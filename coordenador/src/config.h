@@ -29,6 +29,31 @@ constexpr size_t FILA_ESPNOW_ITENS = 16;
 constexpr int64_t HORA_MINIMA_UTC = 1767225600;  // 2026-01-01T00:00:00Z
 constexpr int64_t HORA_MAXIMA_UTC = 4102444800;  // 2100-01-01T00:00:00Z
 
+// RTC DS3231 (Etapa 6, docs/relogio.md). Módulo HW-084 no 3V3 da COORD.
+// Pinos padrão do Wire na DOIT DevKit V1 (variants/doitESP32devkitV1/
+// pins_arduino.h, Arduino-ESP32 3.3.12: SDA = 21, SCL = 22).
+constexpr int RTC_PINO_SDA = 21;
+constexpr int RTC_PINO_SCL = 22;
+// 100 kHz (modo padrão do I²C): o DS3231 aceita até 400 kHz (datasheet, "AC
+// Electrical Characteristics"); com jumpers, a velocidade baixa tem mais folga.
+// Leitura dos 19 registradores (00h–12h): ~2,2 ms (diag_rtc, 06/12/2026).
+constexpr uint32_t RTC_FREQ_I2C = 100000;
+// Tempo máximo de uma transação I²C (o padrão do Wire é 50 ms): o loop() não
+// pode ficar preso se um fio soltar.
+constexpr uint16_t RTC_TIMEOUT_I2C_MS = 10;
+// Conferência do DS3231 (responde? OSF? temperatura): leitura simples, ~2 ms.
+// É o atraso máximo para o /status mostrar um fio solto.
+constexpr uint32_t RTC_VERIFICACAO_MS = 60000;
+// Sincronia do relógio do sistema pelo DS3231: o cristal do ESP32 desvia mais
+// que o do DS3231 (±2 ppm de 0 a 40 °C, datasheet, "Electrical Characteristics").
+// Cada sincronia espera a virada do segundo do DS3231 (até 1 s) sem bloquear o loop().
+constexpr uint32_t RTC_SINCRONIA_MS = 3600000;  // 1 h
+constexpr uint32_t RTC_ESPERA_VIRADA_MS = 1100;  // a virada do segundo tem de aparecer em até 1 s
+constexpr uint32_t RTC_INTERVALO_CONSULTA_MS = 2;  // entre leituras do registrador dos segundos na espera
+// Se o loop() demorar mais que isto entre duas consultas, a virada perde a
+// precisão: a sincronia é refeita em seguida.
+constexpr uint32_t RTC_FOLGA_VIRADA_MS = 20;
+
 // ---------------------------------------------------------------- Histórico (LittleFS)
 // Organização, retenção e capacidade: docs/persistencia.md.
 constexpr const char* FS_ROTULO = "littlefs";  // rótulo da partição em particoes.csv
@@ -69,7 +94,8 @@ constexpr uint8_t TESTE_CONFIRMACAO_MODO = 0;
 #endif
 
 // ---------------------------------------------------------------- API HTTP (Etapa 8, docs/api.md)
-constexpr const char* VERSAO_FIRMWARE = "coordenador 8.1";
+// 8.2: relógio pelo DS3231 (Etapa 6, API revisão 1.4).
+constexpr const char* VERSAO_FIRMWARE = "coordenador 8.2";
 constexpr uint16_t API_PAGINA_PADRAO = 50;   // leituras por página sem "limite"
 constexpr uint16_t API_PAGINA_MAXIMA = 200;  // ~80 KB de JSON (provisório: confirmar com a medição)
 // Convivência com o ESP-NOW (passo 5): a COORD monta cada resposta em blocos e

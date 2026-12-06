@@ -153,7 +153,25 @@ void horaAgora(json::Escritor& e) {
   } else {
     e.nulo();
   }
-  e.campoBool("valida", a.valida).campo("fonte", relogio::nomeFonte(a.fonte)).fimObjeto();
+  e.campoBool("valida", a.valida).campo("fonte", relogio::nomeFonte(a.fonte));
+  // Revisão 1.4 (Etapa 6): situação do DS3231.
+  relogio::EstadoRtc r = relogio::estadoRtc();
+  e.chave("rtc").objeto().campo("estado", ds3231::nomeEstado(r.estado)).chave("temperatura_c");
+  if (r.temTemperatura) e.decimal(r.temperatura_c100, 2);
+  else e.nulo();
+  e.chave("ultima_sincronia_utc");
+  if (r.sincronizou) {
+    char iso[calendario::TAM_ISO];
+    calendario::formatarIso(r.ultimaSincronia_utc, iso);
+    e.texto(iso);
+  } else {
+    e.nulo();
+  }
+  e.chave("ultimo_ajuste_ms");
+  if (r.sincronizou) e.inteiro(r.ultimoAjuste_ms);
+  else e.nulo();
+  e.campoNatural("falhas", r.falhas).campoBool("gravacao_pendente", r.gravacaoPendente).fimObjeto();
+  e.fimObjeto();
 }
 
 void leituraDoRegistro(json::Escritor& e, int64_t id, const registro::Registro& r) {

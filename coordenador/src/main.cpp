@@ -5,7 +5,8 @@
 // histórico no LittleFS (um registro por pacote aceito, linha [FS] gravado).
 // Etapa 7.1: confirmação cumulativa assinada para o nó ("tudo até (boot, seq)
 // está gravado"), enviada antes de gravar; a borda de cada nó só avança depois
-// do close() (docs/protocolo.md, seção 13). (DS3231 e HTTP: etapas 6 e 8.)
+// do close() (docs/protocolo.md, seção 13). HTTP: Etapa 8. Etapa 6: o relógio
+// usa o DS3231 (src/relogio.cpp, docs/relogio.md).
 #include <Arduino.h>
 #include <cstring>
 #include <esp_mac.h>
@@ -50,6 +51,8 @@ void executar(char* linha) {
 
   if (strcmp(linha, "hora") == 0) {
     relogio::comandoHora(argumento);
+  } else if (strcmp(linha, "rtc") == 0) {
+    relogio::comandoRtc(argumento);
   } else if (strcmp(linha, "fs") == 0) {
     historico::comando(argumento);
   } else if (strcmp(linha, "no") == 0) {
@@ -74,7 +77,8 @@ void executar(char* linha) {
     Serial.println("[CONSOLE] comandos:");
     Serial.println("[CONSOLE]   hora                         mostra a hora e a validade");
     Serial.println("[CONSOLE]   hora 1791297000              acerta (epoch UTC, ex.: date +%s)");
-    Serial.println("[CONSOLE]   hora 2026-10-06T14:30:00Z    acerta (ISO 8601, UTC)");
+    Serial.println("[CONSOLE]   hora 2026-10-06T14:30:00Z    acerta (ISO 8601, UTC; grava tambem no DS3231)");
+    Serial.println("[CONSOLE]   rtc                          le o DS3231 agora (linha [RTC] leitura)");
     Serial.println("[CONSOLE]   fs                           estado do historico (LittleFS)");
     Serial.println("[CONSOLE]   fs listar                    resumo de cada segmento");
     Serial.println("[CONSOLE]   fs formatar                  formata a particao (APAGA o historico)");
@@ -308,6 +312,7 @@ void loop() {
   lerConsole();
   exportar::passo();  // uma página por volta: a fila do ESP-NOW continua sendo atendida
   regras::verificar();  // sem_comunicar, a cada ALERTA_VERIFICACAO_MS
+  relogio::passo();     // DS3231: verificação (1 min) e sincronia (1 h), sem bloquear
 
   static uint32_t descartadosAntes = 0;
   uint32_t d = radio::descartadosFilaCheia();
