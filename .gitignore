@@ -32,6 +32,8 @@ segredos.h
 
 # Diagnósticos temporários das etapas (não versionados)
 dados/*/rascunho/
+# Certificados e chaves de TESTE dos experimentos (gerados por experimentos/revisao/gerar_certificados.sh)
+experimentos/*/rascunho/
 
 ART
 
