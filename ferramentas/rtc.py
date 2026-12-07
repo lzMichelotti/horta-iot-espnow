@@ -27,6 +27,8 @@ import argparse
 import datetime as dt
 import math
 import pathlib
+import socket
+import struct
 import sys
 import time
 
@@ -34,6 +36,47 @@ import serial
 
 PORTA_COORD = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5AC9001351-if00"
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
+# Servidores do NTP.br (referência de hora oficial no Brasil): https://ntp.br/
+SERVIDORES_NTP = ("a.st1.ntp.br", "b.st1.ntp.br", "c.st1.ntp.br")
+NTP_EPOCH = 2208988800  # segundos de 1900-01-01 a 1970-01-01 (RFC 5905)
+
+
+def sntp(servidor, tentativas=4):
+    """Erro do relógio do PC pelo SNTP (RFC 4330): (pc_menos_ntp_ms, atraso_ms).
+
+    Fica a consulta com o menor atraso de ida e volta. None se não responder.
+    """
+    melhor = None
+    for _ in range(tentativas):
+        try:
+            with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as so:
+                so.settimeout(2)
+                pedido = bytearray(48)
+                pedido[0] = 0x23  # LI = 0, versão 4, modo 3 (cliente)
+                t1 = time.time()
+                so.sendto(pedido, (servidor, 123))
+                dados, _ = so.recvfrom(48)
+                t4 = time.time()
+        except OSError:
+            continue
+        if len(dados) < 48:
+            continue
+        seg2, fra2, seg3, fra3 = struct.unpack("!IIII", dados[32:48])
+        t2 = seg2 - NTP_EPOCH + fra2 / 2**32
+        t3 = seg3 - NTP_EPOCH + fra3 / 2**32
+        atraso = (t4 - t1) - (t3 - t2)
+        desvio = ((t2 - t1) + (t3 - t4)) / 2  # NTP − PC
+        if melhor is None or atraso < melhor[1]:
+            melhor = (-desvio * 1000, atraso * 1000)
+    return melhor
+
+
+def erro_pc():
+    for s in SERVIDORES_NTP:
+        r = sntp(s)
+        if r:
+            return r
+    return None
 
 
 def abrir(porta, esperar_boot=True):
@@ -165,32 +208,63 @@ def cmd_deriva(a):
     novo = not csv_path.exists()
     with open(csv_path, "a") as csv, open(log_path, "a") as log:
         if novo:
+            # rtc_menos_ntp_ms = rtc_menos_pc_ms + pc_menos_ntp_ms: é esta a coluna da deriva.
             csv.write("pc_utc,pc_epoch,horas,rtc_menos_pc_ms,incerteza_ms,sistema_menos_pc_ms,"
-                      "ida_e_volta_ms,temperatura_c,estado\n")
+                      "ida_e_volta_ms,temperatura_c,estado,pc_menos_ntp_ms,atraso_ntp_ms,rtc_menos_ntp_ms\n")
         s = abrir(a.porta)
         inicio = time.time()
         fim = inicio + a.duracao_h * 3600
-        print(f"[PC] deriva: {csv_path} (a cada {a.intervalo_h} h por {a.duracao_h} h)")
+        print(f"[PC] deriva: {csv_path} (a cada {a.intervalo_h} h por {a.duracao_h} h)", flush=True)
         while True:
-            m = medir(s, log)
+            try:
+                m = medir(s, log)
+            except (serial.SerialException, OSError) as e:
+                # Placa desconectada (usbipd, cabo): tenta reabrir a cada minuto.
+                # Reabrir reinicia a COORD; a linha fica marcada no CSV.
+                log.write(f"{time.time():.3f} [PC] erro na serial: {e}\n")
+                log.flush()
+                try:
+                    s.close()
+                except Exception:
+                    pass
+                time.sleep(60)
+                try:
+                    s = abrir(a.porta)
+                    csv.write(f"{dt.datetime.now(dt.timezone.utc):%Y-%m-%dT%H:%M:%SZ},{time.time():.3f},"
+                              f"{(time.time() - inicio) / 3600:.3f},,,,,,serial_reaberta\n")
+                    csv.flush()
+                except (serial.SerialException, OSError):
+                    pass
+                continue
+            agora = time.time()
             agora = time.time()
             mostrar(m)
+            ntp = erro_pc()
+            txt_ntp = f"{ntp[0]:.1f},{ntp[1]:.1f}" if ntp else ","
+            if ntp:
+                print(f"[PC] PC - NTP.br = {ntp[0]:+.1f} ms (atraso {ntp[1]:.1f} ms)", flush=True)
             if m and "rtc_menos_pc_ms" in m:
+                rtc_ntp = f"{m['rtc_menos_pc_ms'] + ntp[0]:.1f}" if ntp else ""
                 csv.write(
                     f"{dt.datetime.fromtimestamp(agora, dt.timezone.utc):%Y-%m-%dT%H:%M:%SZ},{agora:.3f},"
                     f"{(agora - inicio) / 3600:.3f},{m['rtc_menos_pc_ms']:.1f},{m['incerteza_ms']:.1f},"
-                    f"{m['sistema_menos_pc_ms']:.1f},{m['ida_e_volta_ms']:.1f},{m['temperatura_c']},{m['estado']}\n"
+                    f"{m['sistema_menos_pc_ms']:.1f},{m['ida_e_volta_ms']:.1f},{m['temperatura_c']},{m['estado']},"
+                    f"{txt_ntp},{rtc_ntp}\n"
                 )
             else:
                 estado = m["estado"] if m else "sem_resposta"
                 csv.write(f"{dt.datetime.fromtimestamp(agora, dt.timezone.utc):%Y-%m-%dT%H:%M:%SZ},"
-                          f"{agora:.3f},{(agora - inicio) / 3600:.3f},,,,,,{estado}\n")
+                          f"{agora:.3f},{(agora - inicio) / 3600:.3f},,,,,,{estado},{txt_ntp},\n")
             csv.flush()
             proxima = agora + a.intervalo_h * 3600
             if proxima > fim:
                 break
             # Entre as medições, guarda as linhas [RTC]/[RELOGIO] (sincronias, erros).
-            ler_linhas(s, proxima - time.time(), log=log)
+            try:
+                ler_linhas(s, proxima - time.time(), log=log)
+            except (serial.SerialException, OSError) as e:
+                log.write(f"{time.time():.3f} [PC] erro na serial: {e}\n")
+                log.flush()
         s.close()
 
 
