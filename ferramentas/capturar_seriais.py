@@ -31,9 +31,11 @@ SCAN_SSID = re.compile(r"^(\[SCAN\] -?\d+,-?\d+,).*$")
 # Etapa 8: o token da API ("token gerar") nunca vai para o arquivo.
 TOKEN = re.compile(r"(token novo \(anote; o anterior deixou de valer\): )[0-9a-f]{32}")
 
+# Papéis desde 22/11/2026: COORD = …1351, nó horta1 = …9194 (antes: COORD …2039,
+# NÓ 1 …1351). Outras placas: --porta-coord / --porta-no.
 PORTAS = {
-    "coord": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5AC9002039-if00",
-    "no1": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5AC9001351-if00",
+    "coord": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5AC9001351-if00",
+    "no1": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5AC9009194-if00",
 }
 
 
@@ -50,7 +52,13 @@ def main():
     ap.add_argument("--so", choices=list(PORTAS), help="capturar só uma placa")
     ap.add_argument("--reset-coord-gravacao", type=int, default=0,
                     help="reiniciar a COORD depois da N-ésima gravação após o --coord-off")
+    ap.add_argument("--porta-coord", help="porta da COORD (padrão: " + PORTAS["coord"] + ")")
+    ap.add_argument("--porta-no", help="porta do NÓ (padrão: " + PORTAS["no1"] + ")")
     args = ap.parse_args()
+    if args.porta_coord:
+        PORTAS["coord"] = args.porta_coord
+    if args.porta_no:
+        PORTAS["no1"] = args.porta_no
 
     # Eventos de RTS por placa: (instante, valor). RTS ativo = EN em 0 = chip em reset.
     eventos = {"coord": [], "no1": []}
