@@ -1,0 +1,960 @@
+    0.018 ets Jul 29 2019 12:21:46
+    0.018 
+    0.018 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.018 configsip: 0, SPIWP:0xee
+    0.029 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.029 mode:DIO, clock div:1
+    0.029 load:0x3fff0030,len:4876
+    0.029 ho 0 tail 12 room 4
+    0.035 load:0x40078000,len:16532
+    0.035 load:0x40080400,len:3500
+    0.035 entry 0x400805b4
+    3.337 [CICLO] wifi_dhcp,0,0,2972713,2721618,-1,-1,-1,32507,3032787,0,0
+    5.286 ets Jul 29 2019 12:21:46
+    5.286 
+    5.286 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    5.286 configsip: 0, SPIWP:0xee
+    5.296 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    5.296 mode:DIO, clock div:1
+    5.297 load:0x3fff0030,len:4876
+    5.297 ho 0 tail 12 room 4
+    5.302 load:0x40078000,len:16532
+    5.303 load:0x40080400,len:3500
+    5.303 entry 0x400805b4
+    6.670 [CICLO] wifi_dhcp,1,1,1260713,243885,1259848,1141,21758,32351,1342794,1,-52
+   10.291 ets Jul 29 2019 12:21:46
+   10.291 
+   10.291 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   10.291 configsip: 0, SPIWP:0xee
+   10.302 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   10.302 mode:DIO, clock div:1
+   10.302 load:0x3fff0030,len:4876
+   10.302 ho 0 tail 12 room 4
+   10.308 load:0x40078000,len:16532
+   10.308 load:0x40080400,len:3500
+   10.308 entry 0x400805b4
+   11.683 [CICLO] wifi_dhcp,2,1,1259711,243720,1258847,1144,19759,42351,1349790,1,-53
+   15.297 ets Jul 29 2019 12:21:46
+   15.297 
+   15.297 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   15.297 configsip: 0, SPIWP:0xee
+   15.308 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   15.308 mode:DIO, clock div:1
+   15.308 load:0x3fff0030,len:4876
+   15.309 ho 0 tail 12 room 4
+   15.314 load:0x40078000,len:16532
+   15.314 load:0x40080400,len:3500
+   15.315 entry 0x400805b4
+   16.797 [CICLO] wifi_dhcp,3,1,1330713,277286,1329848,1141,26758,72352,1457789,1,-55
+   20.305 ets Jul 29 2019 12:21:46
+   20.305 
+   20.305 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   20.305 configsip: 0, SPIWP:0xee
+   20.316 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   20.316 mode:DIO, clock div:1
+   20.317 load:0x3fff0030,len:4876
+   20.317 ho 0 tail 12 room 4
+   20.322 load:0x40078000,len:16532
+   20.322 load:0x40080400,len:3500
+   20.323 entry 0x400805b4
+   21.688 [CICLO] wifi_dhcp,4,1,1261712,245645,1260847,1143,18758,32355,1340790,1,-56
+   25.309 ets Jul 29 2019 12:21:46
+   25.309 
+   25.309 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   25.310 configsip: 0, SPIWP:0xee
+   25.320 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   25.320 mode:DIO, clock div:1
+   25.320 load:0x3fff0030,len:4876
+   25.320 ho 0 tail 12 room 4
+   25.326 load:0x40078000,len:16532
+   25.326 load:0x40080400,len:3500
+   25.327 entry 0x400805b4
+   26.707 [CICLO] wifi_dhcp,5,1,1265714,248122,1264848,1144,19758,42351,1355785,1,-56
+   30.316 ets Jul 29 2019 12:21:46
+   30.316 
+   30.317 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   30.317 configsip: 0, SPIWP:0xee
+   30.327 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   30.327 mode:DIO, clock div:1
+   30.328 load:0x3fff0030,len:4876
+   30.328 ho 0 tail 12 room 4
+   30.333 load:0x40078000,len:16532
+   30.334 load:0x40080400,len:3500
+   30.334 entry 0x400805b4
+   31.710 [CICLO] wifi_dhcp,6,1,1269713,250505,1268848,1144,20772,32345,1350794,1,-55
+   35.322 ets Jul 29 2019 12:21:46
+   35.322 
+   35.322 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   35.323 configsip: 0, SPIWP:0xee
+   35.334 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   35.334 mode:DIO, clock div:1
+   35.334 load:0x3fff0030,len:4876
+   35.334 ho 0 tail 12 room 4
+   35.340 load:0x40078000,len:16532
+   35.340 load:0x40080400,len:3500
+   35.340 entry 0x400805b4
+   36.717 [CICLO] wifi_dhcp,7,1,1267718,246663,1266841,1339,24796,32319,1352788,1,-57
+   40.327 ets Jul 29 2019 12:21:46
+   40.328 
+   40.328 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   40.328 configsip: 0, SPIWP:0xee
+   40.339 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   40.339 mode:DIO, clock div:1
+   40.339 load:0x3fff0030,len:4876
+   40.339 ho 0 tail 12 room 4
+   40.345 load:0x40078000,len:16532
+   40.345 load:0x40080400,len:3500
+   40.345 entry 0x400805b4
+   41.726 [CICLO] wifi_dhcp,8,1,1263713,243771,1262849,1142,22789,42324,1356788,1,-56
+   45.336 ets Jul 29 2019 12:21:46
+   45.336 
+   45.336 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   45.337 configsip: 0, SPIWP:0xee
+   45.347 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   45.348 mode:DIO, clock div:1
+   45.348 load:0x3fff0030,len:4876
+   45.348 ho 0 tail 12 room 4
+   45.353 load:0x40078000,len:16532
+   45.353 load:0x40080400,len:3500
+   45.354 entry 0x400805b4
+   46.740 [CICLO] wifi_dhcp,9,1,1260713,243879,1259849,1141,30758,42365,1361796,1,-56
+   50.342 ets Jul 29 2019 12:21:46
+   50.342 
+   50.342 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   50.342 configsip: 0, SPIWP:0xee
+   50.352 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   50.352 mode:DIO, clock div:1
+   50.352 load:0x3fff0030,len:4876
+   50.352 ho 0 tail 12 room 4
+   50.358 load:0x40078000,len:16532
+   50.358 load:0x40080400,len:3500
+   50.358 entry 0x400805b4
+   51.726 [CICLO] wifi_dhcp,10,1,1262713,244671,1261850,1141,20759,32359,1343790,1,-57
+   55.349 ets Jul 29 2019 12:21:46
+   55.349 
+   55.350 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   55.350 configsip: 0, SPIWP:0xee
+   55.360 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   55.361 mode:DIO, clock div:1
+   55.361 load:0x3fff0030,len:4876
+   55.361 ho 0 tail 12 room 4
+   55.366 load:0x40078000,len:16532
+   55.367 load:0x40080400,len:3500
+   55.367 entry 0x400805b4
+   56.743 [CICLO] wifi_dhcp,11,1,1261713,244084,1260848,1143,19758,42350,1351790,1,-56
+   60.360 ets Jul 29 2019 12:21:46
+   60.360 
+   60.360 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   60.360 configsip: 0, SPIWP:0xee
+   60.371 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   60.371 mode:DIO, clock div:1
+   60.371 load:0x3fff0030,len:4876
+   60.371 ho 0 tail 12 room 4
+   60.377 load:0x40078000,len:16532
+   60.377 load:0x40080400,len:3500
+   60.377 entry 0x400805b4
+   61.743 [CICLO] wifi_dhcp,12,1,1260713,242735,1259848,1144,19759,32352,1340789,1,-56
+   65.366 ets Jul 29 2019 12:21:46
+   65.366 
+   65.367 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   65.367 configsip: 0, SPIWP:0xee
+   65.378 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   65.378 mode:DIO, clock div:1
+   65.378 load:0x3fff0030,len:4876
+   65.378 ho 0 tail 12 room 4
+   65.384 load:0x40078000,len:16532
+   65.384 load:0x40080400,len:3500
+   65.384 entry 0x400805b4
+   66.766 [CICLO] wifi_dhcp,13,1,1267712,249760,1266848,1144,18759,42349,1356788,1,-55
+   70.376 ets Jul 29 2019 12:21:46
+   70.376 
+   70.376 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   70.376 configsip: 0, SPIWP:0xee
+   70.387 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   70.387 mode:DIO, clock div:1
+   70.391 load:0x3fff0030,len:4876
+   70.391 ho 0 tail 12 room 4
+   70.393 load:0x40078000,len:16532
+   70.393 load:0x40080400,len:3500
+   70.393 entry 0x400805b4
+   71.799 [CICLO] wifi_dhcp,14,1,1261713,245762,1260849,1144,38788,52332,1380794,1,-55
+   75.381 ets Jul 29 2019 12:21:46
+   75.381 
+   75.381 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   75.381 configsip: 0, SPIWP:0xee
+   75.392 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   75.392 mode:DIO, clock div:1
+   75.396 load:0x3fff0030,len:4876
+   75.396 ho 0 tail 12 room 4
+   75.398 load:0x40078000,len:16532
+   75.398 load:0x40080400,len:3500
+   75.398 entry 0x400805b4
+   76.851 [CICLO] wifi_dhcp,15,1,1267713,251123,1266849,1144,19791,112323,1427789,1,-55
+   80.388 ets Jul 29 2019 12:21:46
+   80.388 
+   80.388 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   80.388 configsip: 0, SPIWP:0xee
+   80.399 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   80.399 mode:DIO, clock div:1
+   80.399 load:0x3fff0030,len:4876
+   80.399 ho 0 tail 12 room 4
+   80.405 load:0x40078000,len:16532
+   80.405 load:0x40080400,len:3500
+   80.405 entry 0x400805b4
+   81.793 [CICLO] wifi_dhcp,16,1,1272713,251259,1271849,1144,19759,42349,1362786,1,-56
+   85.394 ets Jul 29 2019 12:21:46
+   85.394 
+   85.394 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   85.394 configsip: 0, SPIWP:0xee
+   85.405 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   85.405 mode:DIO, clock div:1
+   85.405 load:0x3fff0030,len:4876
+   85.406 ho 0 tail 12 room 4
+   85.411 load:0x40078000,len:16532
+   85.411 load:0x40080400,len:3500
+   85.411 entry 0x400805b4
+   86.783 [CICLO] wifi_dhcp,17,1,1265713,245416,1264840,1141,20786,32339,1346798,1,-55
+   90.398 ets Jul 29 2019 12:21:46
+   90.398 
+   90.398 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   90.399 configsip: 0, SPIWP:0xee
+   90.409 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   90.409 mode:DIO, clock div:1
+   90.410 load:0x3fff0030,len:4876
+   90.410 ho 0 tail 12 room 4
+   90.415 load:0x40078000,len:16532
+   90.416 load:0x40080400,len:3500
+   90.416 entry 0x400805b4
+   91.800 [CICLO] wifi_dhcp,18,1,1265712,243517,1264847,1142,23780,42334,1359789,1,-54
+   95.404 ets Jul 29 2019 12:21:46
+   95.404 
+   95.404 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   95.405 configsip: 0, SPIWP:0xee
+   95.415 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   95.415 mode:DIO, clock div:1
+   95.415 load:0x3fff0030,len:4876
+   95.415 ho 0 tail 12 room 4
+   95.421 load:0x40078000,len:16532
+   95.421 load:0x40080400,len:3500
+   95.422 entry 0x400805b4
+   96.805 [CICLO] wifi_dhcp,19,1,1265713,244574,1264849,1142,22759,42351,1358795,1,-54
+  100.410 ets Jul 29 2019 12:21:46
+  100.410 
+  100.410 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  100.410 configsip: 0, SPIWP:0xee
+  100.421 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  100.422 mode:DIO, clock div:1
+  100.422 load:0x3fff0030,len:4876
+  100.422 ho 0 tail 12 room 4
+  100.427 load:0x40078000,len:16532
+  100.428 load:0x40080400,len:3500
+  100.428 entry 0x400805b4
+  101.809 [CICLO] wifi_dhcp,20,1,1265714,248446,1264849,1141,20758,42351,1356792,1,-55
+  105.418 ets Jul 29 2019 12:21:46
+  105.418 
+  105.419 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  105.419 configsip: 0, SPIWP:0xee
+  105.429 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  105.429 mode:DIO, clock div:1
+  105.430 load:0x3fff0030,len:4876
+  105.430 ho 0 tail 12 room 4
+  105.435 load:0x40078000,len:16532
+  105.435 load:0x40080400,len:3500
+  105.436 entry 0x400805b4
+  107.030 [CICLO] wifi_dhcp,21,1,1263714,242782,1262849,1144,25758,252349,1569787,1,-55
+  110.426 ets Jul 29 2019 12:21:46
+  110.426 
+  110.426 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  110.426 configsip: 0, SPIWP:0xee
+  110.437 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  110.437 mode:DIO, clock div:1
+  110.444 load:0x3fff0030,len:4876
+  110.444 ho 0 tail 12 room 4
+  110.444 load:0x40078000,len:16532
+  110.444 load:0x40080400,len:3500
+  110.444 entry 0x400805b4
+  111.811 [CICLO] wifi_dhcp,22,1,1263714,243000,1262848,1144,19878,32243,1343796,1,-55
+  115.429 ets Jul 29 2019 12:21:46
+  115.429 
+  115.429 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  115.429 configsip: 0, SPIWP:0xee
+  115.440 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  115.440 mode:DIO, clock div:1
+  115.444 load:0x3fff0030,len:4876
+  115.444 ho 0 tail 12 room 4
+  115.446 load:0x40078000,len:16532
+  115.446 load:0x40080400,len:3500
+  115.446 entry 0x400805b4
+  116.824 [CICLO] wifi_dhcp,23,1,1264712,248457,1263848,1144,17758,42349,1352792,1,-55
+  120.436 ets Jul 29 2019 12:21:46
+  120.436 
+  120.437 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  120.437 configsip: 0, SPIWP:0xee
+  120.448 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  120.448 mode:DIO, clock div:1
+  120.448 load:0x3fff0030,len:4876
+  120.448 ho 0 tail 12 room 4
+  120.454 load:0x40078000,len:16532
+  120.454 load:0x40080400,len:3500
+  120.454 entry 0x400805b4
+  121.860 [CICLO] wifi_dhcp,24,1,1271713,255831,1270848,1144,19758,62353,1381789,1,-55
+  125.445 ets Jul 29 2019 12:21:46
+  125.445 
+  125.445 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  125.445 configsip: 0, SPIWP:0xee
+  125.456 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  125.456 mode:DIO, clock div:1
+  125.456 load:0x3fff0030,len:4876
+  125.456 ho 0 tail 12 room 4
+  125.462 load:0x40078000,len:16532
+  125.468 load:0x40080400,len:3500
+  125.468 entry 0x400805b4
+  126.838 [CICLO] wifi_dhcp,25,1,1268713,250926,1267848,1144,21758,32354,1350792,1,-56
+  130.452 ets Jul 29 2019 12:21:46
+  130.452 
+  130.452 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  130.453 configsip: 0, SPIWP:0xee
+  130.463 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  130.464 mode:DIO, clock div:1
+  130.464 load:0x3fff0030,len:4876
+  130.464 ho 0 tail 12 room 4
+  130.470 load:0x40078000,len:16532
+  130.470 load:0x40080400,len:3500
+  130.470 entry 0x400805b4
+  131.840 [CICLO] wifi_dhcp,26,1,1262713,243106,1261842,1389,22762,32351,1345791,1,-55
+  135.457 ets Jul 29 2019 12:21:46
+  135.457 
+  135.457 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  135.457 configsip: 0, SPIWP:0xee
+  135.468 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  135.468 mode:DIO, clock div:1
+  135.468 load:0x3fff0030,len:4876
+  135.468 ho 0 tail 12 room 4
+  135.474 load:0x40078000,len:16532
+  135.474 load:0x40080400,len:3500
+  135.474 entry 0x400805b4
+  136.966 [CICLO] wifi_dhcp,27,1,1263712,243483,1262847,1142,42758,132353,1466793,1,-54
+  140.463 ets Jul 29 2019 12:21:46
+  140.463 
+  140.464 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  140.464 configsip: 0, SPIWP:0xee
+  140.474 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  140.475 mode:DIO, clock div:1
+  140.475 load:0x3fff0030,len:4876
+  140.475 ho 0 tail 12 room 4
+  140.481 load:0x40078000,len:16532
+  140.481 load:0x40080400,len:3500
+  140.481 entry 0x400805b4
+  141.857 [CICLO] wifi_dhcp,28,1,1260713,243442,1259849,1142,20759,42348,1351791,1,-53
+  145.472 ets Jul 29 2019 12:21:46
+  145.472 
+  145.472 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  145.472 configsip: 0, SPIWP:0xee
+  145.482 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  145.483 mode:DIO, clock div:1
+  145.483 load:0x3fff0030,len:4876
+  145.483 ho 0 tail 12 room 4
+  145.488 load:0x40078000,len:16532
+  145.488 load:0x40080400,len:3500
+  145.488 entry 0x400805b4
+  146.878 [CICLO] wifi_dhcp,29,1,1273713,254699,1272849,1142,20765,42347,1364789,1,-52
+  150.481 ets Jul 29 2019 12:21:46
+  150.481 
+  150.481 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  150.481 configsip: 0, SPIWP:0xee
+  150.492 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  150.492 mode:DIO, clock div:1
+  150.492 load:0x3fff0030,len:4876
+  150.492 ho 0 tail 12 room 4
+  150.498 load:0x40078000,len:16532
+  150.498 load:0x40080400,len:3500
+  150.498 entry 0x400805b4
+  151.867 [CICLO] wifi_dhcp,30,1,1260713,242732,1259848,1141,22760,32351,1343789,1,-53
+  155.485 ets Jul 29 2019 12:21:46
+  155.485 
+  155.486 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  155.486 configsip: 0, SPIWP:0xee
+  155.496 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  155.497 mode:DIO, clock div:1
+  155.497 load:0x3fff0030,len:4876
+  155.497 ho 0 tail 12 room 4
+  155.502 load:0x40078000,len:16532
+  155.502 load:0x40080400,len:3500
+  155.503 entry 0x400805b4
+  156.848 [CICLO] wifi_dhcp,31,1,1260714,243242,1259849,1143,19758,12355,1320793,1,-54
+  160.497 ets Jul 29 2019 12:21:46
+  160.497 
+  160.497 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  160.497 configsip: 0, SPIWP:0xee
+  160.508 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  160.508 mode:DIO, clock div:1
+  160.508 load:0x3fff0030,len:4876
+  160.508 ho 0 tail 12 room 4
+  160.514 load:0x40078000,len:16532
+  160.514 load:0x40080400,len:3500
+  160.514 entry 0x400805b4
+  161.877 [CICLO] wifi_dhcp,32,1,1259713,243357,1258850,1144,17758,32359,1337796,1,-52
+  165.505 ets Jul 29 2019 12:21:46
+  165.506 
+  165.506 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  165.506 configsip: 0, SPIWP:0xee
+  165.517 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  165.517 mode:DIO, clock div:1
+  165.517 load:0x3fff0030,len:4876
+  165.517 ho 0 tail 12 room 4
+  165.523 load:0x40078000,len:16532
+  165.523 load:0x40080400,len:3500
+  165.523 entry 0x400805b4
+  166.971 [CICLO] wifi_dhcp,33,1,1261713,245275,1260849,1144,21759,112350,1423787,1,-54
+  170.511 ets Jul 29 2019 12:21:46
+  170.511 
+  170.511 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  170.512 configsip: 0, SPIWP:0xee
+  170.522 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  170.522 mode:DIO, clock div:1
+  170.522 load:0x3fff0030,len:4876
+  170.523 ho 0 tail 12 room 4
+  170.528 load:0x40078000,len:16532
+  170.528 load:0x40080400,len:3500
+  170.528 entry 0x400805b4
+  171.930 [CICLO] wifi_dhcp,34,1,1266712,249109,1265847,1144,39758,42352,1376789,1,-55
+  175.516 ets Jul 29 2019 12:21:46
+  175.517 
+  175.517 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  175.517 configsip: 0, SPIWP:0xee
+  175.528 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  175.528 mode:DIO, clock div:1
+  175.528 load:0x3fff0030,len:4876
+  175.528 ho 0 tail 12 room 4
+  175.534 load:0x40078000,len:16532
+  175.534 load:0x40080400,len:3500
+  175.534 entry 0x400805b4
+  176.912 [CICLO] wifi_dhcp,35,1,1273713,257363,1272849,1144,18758,32354,1352791,1,-55
+  180.524 ets Jul 29 2019 12:21:46
+  180.524 
+  180.524 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  180.524 configsip: 0, SPIWP:0xee
+  180.535 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  180.535 mode:DIO, clock div:1
+  180.535 load:0x3fff0030,len:4876
+  180.535 ho 0 tail 12 room 4
+  180.541 load:0x40078000,len:16532
+  180.541 load:0x40080400,len:3500
+  180.541 entry 0x400805b4
+  181.922 [CICLO] wifi_dhcp,36,1,1275713,246505,1274849,1144,19758,32352,1355789,1,-54
+  185.531 ets Jul 29 2019 12:21:46
+  185.531 
+  185.532 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  185.532 configsip: 0, SPIWP:0xee
+  185.542 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  185.543 mode:DIO, clock div:1
+  185.543 load:0x3fff0030,len:4876
+  185.543 ho 0 tail 12 room 4
+  185.548 load:0x40078000,len:16532
+  185.549 load:0x40080400,len:3500
+  185.549 entry 0x400805b4
+  186.921 [CICLO] wifi_dhcp,37,1,1265713,242518,1264848,1142,21759,32352,1347791,1,-54
+  190.537 ets Jul 29 2019 12:21:46
+  190.538 
+  190.538 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  190.538 configsip: 0, SPIWP:0xee
+  190.549 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  190.549 mode:DIO, clock div:1
+  190.549 load:0x3fff0030,len:4876
+  190.549 ho 0 tail 12 room 4
+  190.555 load:0x40078000,len:16532
+  190.555 load:0x40080400,len:3500
+  190.555 entry 0x400805b4
+  191.939 [CICLO] wifi_dhcp,38,1,1265714,245483,1264848,1142,22759,42350,1358786,1,-53
+  195.543 ets Jul 29 2019 12:21:46
+  195.543 
+  195.544 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  195.544 configsip: 0, SPIWP:0xee
+  195.555 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  195.555 mode:DIO, clock div:1
+  195.555 load:0x3fff0030,len:4876
+  195.555 ho 0 tail 12 room 4
+  195.561 load:0x40078000,len:16532
+  195.561 load:0x40080400,len:3500
+  195.561 entry 0x400805b4
+  196.986 [CICLO] wifi_dhcp,39,1,1264711,247239,1263847,1142,44768,62340,1399787,1,-52
+  200.550 ets Jul 29 2019 12:21:46
+  200.550 
+  200.551 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  200.551 configsip: 0, SPIWP:0xee
+  200.561 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  200.562 mode:DIO, clock div:1
+  200.562 load:0x3fff0030,len:4876
+  200.562 ho 0 tail 12 room 4
+  200.567 load:0x40078000,len:16532
+  200.568 load:0x40080400,len:3500
+  200.568 entry 0x400805b4
+  203.593 [CICLO] wifi_dhcp,40,0,2972713,-1,-1,-1,-1,2081,3002360,0,0
+  205.572 ets Jul 29 2019 12:21:46
+  205.572 
+  205.576 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  205.577 configsip: 0, SPIWP:0xee
+  205.583 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  205.584 mode:DIO, clock div:1
+  205.584 load:0x3fff0030,len:4876
+  205.584 ho 0 tail 12 room 4
+  205.590 load:0x40078000,len:16532
+  205.590 load:0x40080400,len:3500
+  205.590 entry 0x400805b4
+  208.615 [CICLO] wifi_dhcp,41,0,2972713,-1,-1,-1,-1,2080,3002360,0,0
+  210.593 ets Jul 29 2019 12:21:46
+  210.593 
+  210.597 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  210.597 configsip: 0, SPIWP:0xee
+  210.604 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  210.604 mode:DIO, clock div:1
+  210.604 load:0x3fff0030,len:4876
+  210.604 ho 0 tail 12 room 4
+  210.610 load:0x40078000,len:16532
+  210.610 load:0x40080400,len:3500
+  210.610 entry 0x400805b4
+  213.636 [CICLO] wifi_dhcp,42,0,2972713,-1,-1,-1,-1,2080,3002364,0,0
+  215.612 ets Jul 29 2019 12:21:46
+  215.612 
+  215.616 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  215.616 configsip: 0, SPIWP:0xee
+  215.623 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  215.623 mode:DIO, clock div:1
+  215.623 load:0x3fff0030,len:4876
+  215.623 ho 0 tail 12 room 4
+  215.629 load:0x40078000,len:16532
+  215.629 load:0x40080400,len:3500
+  215.629 entry 0x400805b4
+  218.655 [CICLO] wifi_dhcp,43,0,2972714,-1,-1,-1,-1,2082,3002363,0,0
+  220.633 ets Jul 29 2019 12:21:46
+  220.633 
+  220.637 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  220.637 configsip: 0, SPIWP:0xee
+  220.644 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  220.644 mode:DIO, clock div:1
+  220.645 load:0x3fff0030,len:4876
+  220.645 ho 0 tail 12 room 4
+  220.650 load:0x40078000,len:16532
+  220.651 load:0x40080400,len:3500
+  220.651 entry 0x400805b4
+  223.676 [CICLO] wifi_dhcp,44,0,2972713,-1,-1,-1,-1,2160,3002443,0,0
+  225.653 ets Jul 29 2019 12:21:46
+  225.653 
+  225.657 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  225.657 configsip: 0, SPIWP:0xee
+  225.664 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  225.664 mode:DIO, clock div:1
+  225.664 load:0x3fff0030,len:4876
+  225.664 ho 0 tail 12 room 4
+  225.670 load:0x40078000,len:16532
+  225.670 load:0x40080400,len:3500
+  225.670 entry 0x400805b4
+  228.696 [CICLO] wifi_dhcp,45,0,2972714,-1,-1,-1,-1,2083,3002361,0,0
+  230.673 ets Jul 29 2019 12:21:46
+  230.673 
+  230.674 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  230.674 configsip: 0, SPIWP:0xee
+  230.684 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  230.684 mode:DIO, clock div:1
+  230.684 load:0x3fff0030,len:4876
+  230.685 ho 0 tail 12 room 4
+  230.690 load:0x40078000,len:16532
+  230.690 load:0x40080400,len:3500
+  230.691 entry 0x400805b4
+  233.716 [CICLO] wifi_dhcp,46,0,2972714,-1,-1,-1,-1,2163,3002447,0,0
+  235.693 ets Jul 29 2019 12:21:46
+  235.693 
+  235.693 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  235.693 configsip: 0, SPIWP:0xee
+  235.704 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  235.704 mode:DIO, clock div:1
+  235.704 load:0x3fff0030,len:4876
+  235.704 ho 0 tail 12 room 4
+  235.710 load:0x40078000,len:16532
+  235.710 load:0x40080400,len:3500
+  235.710 entry 0x400805b4
+  238.736 [CICLO] wifi_dhcp,47,0,2972714,-1,-1,-1,-1,2083,3002365,0,0
+  240.714 ets Jul 29 2019 12:21:46
+  240.714 
+  240.718 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  240.718 configsip: 0, SPIWP:0xee
+  240.725 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  240.725 mode:DIO, clock div:1
+  240.725 load:0x3fff0030,len:4876
+  240.725 ho 0 tail 12 room 4
+  240.731 load:0x40078000,len:16532
+  240.731 load:0x40080400,len:3500
+  240.731 entry 0x400805b4
+  243.756 [CICLO] wifi_dhcp,48,0,2972714,-1,-1,-1,-1,2050,3002335,0,0
+  245.734 ets Jul 29 2019 12:21:46
+  245.735 
+  245.735 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  245.735 configsip: 0, SPIWP:0xee
+  245.746 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  245.746 mode:DIO, clock div:1
+  245.746 load:0x3fff0030,len:4876
+  245.746 ho 0 tail 12 room 4
+  245.752 load:0x40078000,len:16532
+  245.752 load:0x40080400,len:3500
+  245.752 entry 0x400805b4
+  248.778 [CICLO] wifi_dhcp,49,0,2972714,-1,-1,-1,-1,2050,3002333,0,0
+  250.756 ets Jul 29 2019 12:21:46
+  250.756 
+  250.757 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  250.757 configsip: 0, SPIWP:0xee
+  250.768 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  250.768 mode:DIO, clock div:1
+  250.768 load:0x3fff0030,len:4876
+  250.768 ho 0 tail 12 room 4
+  250.774 load:0x40078000,len:16532
+  250.774 load:0x40080400,len:3500
+  250.774 entry 0x400805b4
+  253.800 [CICLO] wifi_dhcp,50,0,2972714,-1,-1,-1,-1,2082,3002368,0,0
+  255.777 ets Jul 29 2019 12:21:46
+  255.777 
+  255.777 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  255.777 configsip: 0, SPIWP:0xee
+  255.788 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  255.788 mode:DIO, clock div:1
+  255.788 load:0x3fff0030,len:4876
+  255.789 ho 0 tail 12 room 4
+  255.794 load:0x40078000,len:16532
+  255.795 load:0x40080400,len:3500
+  255.795 entry 0x400805b4
+  258.820 [CICLO] wifi_dhcp,51,0,2972714,-1,-1,-1,-1,2079,3002366,0,0
+  260.797 ets Jul 29 2019 12:21:46
+  260.797 
+  260.798 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  260.798 configsip: 0, SPIWP:0xee
+  260.808 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  260.808 mode:DIO, clock div:1
+  260.809 load:0x3fff0030,len:4876
+  260.809 ho 0 tail 12 room 4
+  260.814 load:0x40078000,len:16532
+  260.815 load:0x40080400,len:3500
+  260.815 entry 0x400805b4
+  263.840 [CICLO] wifi_dhcp,52,0,2972713,-1,-1,-1,-1,2050,3002334,0,0
+  265.817 ets Jul 29 2019 12:21:46
+  265.817 
+  265.818 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  265.818 configsip: 0, SPIWP:0xee
+  265.828 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  265.828 mode:DIO, clock div:1
+  265.828 load:0x3fff0030,len:4876
+  265.829 ho 0 tail 12 room 4
+  265.834 load:0x40078000,len:16532
+  265.835 load:0x40080400,len:3500
+  265.835 entry 0x400805b4
+  268.861 [CICLO] wifi_dhcp,53,0,2972714,-1,-1,-1,-1,2079,3002366,0,0
+  270.838 ets Jul 29 2019 12:21:46
+  270.838 
+  270.839 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  270.839 configsip: 0, SPIWP:0xee
+  270.850 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  270.850 mode:DIO, clock div:1
+  270.850 load:0x3fff0030,len:4876
+  270.850 ho 0 tail 12 room 4
+  270.856 load:0x40078000,len:16532
+  270.856 load:0x40080400,len:3500
+  270.856 entry 0x400805b4
+  273.881 [CICLO] wifi_dhcp,54,0,2972714,-1,-1,-1,-1,2079,3002362,0,0
+  275.858 ets Jul 29 2019 12:21:46
+  275.858 
+  275.858 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  275.859 configsip: 0, SPIWP:0xee
+  275.870 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  275.870 mode:DIO, clock div:1
+  275.870 load:0x3fff0030,len:4876
+  275.870 ho 0 tail 12 room 4
+  275.875 load:0x40078000,len:16532
+  275.876 load:0x40080400,len:3500
+  275.876 entry 0x400805b4
+  278.901 [CICLO] wifi_dhcp,55,0,2972714,-1,-1,-1,-1,2079,3002363,0,0
+  280.879 ets Jul 29 2019 12:21:46
+  280.879 
+  280.883 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  280.884 configsip: 0, SPIWP:0xee
+  280.890 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  280.891 mode:DIO, clock div:1
+  280.891 load:0x3fff0030,len:4876
+  280.891 ho 0 tail 12 room 4
+  280.896 load:0x40078000,len:16532
+  280.897 load:0x40080400,len:3500
+  280.897 entry 0x400805b4
+  283.922 [CICLO] wifi_dhcp,56,0,2972713,-1,-1,-1,-1,2080,3002363,0,0
+  285.900 ets Jul 29 2019 12:21:46
+  285.900 
+  285.900 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  285.900 configsip: 0, SPIWP:0xee
+  285.911 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  285.911 mode:DIO, clock div:1
+  285.911 load:0x3fff0030,len:4876
+  285.911 ho 0 tail 12 room 4
+  285.917 load:0x40078000,len:16532
+  285.917 load:0x40080400,len:3500
+  285.917 entry 0x400805b4
+  288.943 [CICLO] wifi_dhcp,57,0,2972714,-1,-1,-1,-1,2079,3002365,0,0
+  290.921 ets Jul 29 2019 12:21:46
+  290.921 
+  290.921 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  290.921 configsip: 0, SPIWP:0xee
+  290.932 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  290.932 mode:DIO, clock div:1
+  290.932 load:0x3fff0030,len:4876
+  290.932 ho 0 tail 12 room 4
+  290.938 load:0x40078000,len:16532
+  290.938 load:0x40080400,len:3500
+  290.938 entry 0x400805b4
+  293.964 [CICLO] wifi_dhcp,58,0,2972712,-1,-1,-1,-1,2077,3002357,0,0
+  295.942 ets Jul 29 2019 12:21:46
+  295.942 
+  295.942 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  295.942 configsip: 0, SPIWP:0xee
+  295.953 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  295.953 mode:DIO, clock div:1
+  295.953 load:0x3fff0030,len:4876
+  295.953 ho 0 tail 12 room 4
+  295.959 load:0x40078000,len:16532
+  295.959 load:0x40080400,len:3500
+  295.959 entry 0x400805b4
+  298.985 [CICLO] wifi_dhcp,59,0,2972713,-1,-1,-1,-1,2079,3002368,0,0
+  300.963 ets Jul 29 2019 12:21:46
+  300.963 
+  300.964 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  300.964 configsip: 0, SPIWP:0xee
+  300.974 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  300.975 mode:DIO, clock div:1
+  300.975 load:0x3fff0030,len:4876
+  300.975 ho 0 tail 12 room 4
+  300.981 load:0x40078000,len:16532
+  300.981 load:0x40080400,len:3500
+  300.981 entry 0x400805b4
+  304.007 [CICLO] wifi_dhcp,60,0,2972714,-1,-1,-1,-1,2078,3002365,0,0
+  305.984 ets Jul 29 2019 12:21:46
+  305.984 
+  305.985 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  305.985 configsip: 0, SPIWP:0xee
+  305.995 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  305.996 mode:DIO, clock div:1
+  305.996 load:0x3fff0030,len:4876
+  305.996 ho 0 tail 12 room 4
+  306.001 load:0x40078000,len:16532
+  306.002 load:0x40080400,len:3500
+  306.002 entry 0x400805b4
+  309.027 [CICLO] wifi_dhcp,61,0,2972714,-1,-1,-1,-1,2079,3002361,0,0
+  311.004 ets Jul 29 2019 12:21:46
+  311.004 
+  311.004 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  311.005 configsip: 0, SPIWP:0xee
+  311.015 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  311.015 mode:DIO, clock div:1
+  311.015 load:0x3fff0030,len:4876
+  311.016 ho 0 tail 12 room 4
+  311.021 load:0x40078000,len:16532
+  311.021 load:0x40080400,len:3500
+  311.021 entry 0x400805b4
+  314.047 [CICLO] wifi_dhcp,62,0,2972714,-1,-1,-1,-1,2078,3002366,0,0
+  316.024 ets Jul 29 2019 12:21:46
+  316.024 
+  316.025 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  316.025 configsip: 0, SPIWP:0xee
+  316.035 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  316.035 mode:DIO, clock div:1
+  316.035 load:0x3fff0030,len:4876
+  316.036 ho 0 tail 12 room 4
+  316.041 load:0x40078000,len:16532
+  316.041 load:0x40080400,len:3500
+  316.041 entry 0x400805b4
+  319.067 [CICLO] wifi_dhcp,63,0,2972712,-1,-1,-1,-1,2083,3002373,0,0
+  321.045 ets Jul 29 2019 12:21:46
+  321.045 
+  321.046 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  321.046 configsip: 0, SPIWP:0xee
+  321.056 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  321.056 mode:DIO, clock div:1
+  321.056 load:0x3fff0030,len:4876
+  321.057 ho 0 tail 12 room 4
+  321.062 load:0x40078000,len:16532
+  321.062 load:0x40080400,len:3500
+  321.062 entry 0x400805b4
+  324.088 [CICLO] wifi_dhcp,64,0,2972713,-1,-1,-1,-1,2080,3002365,0,0
+  326.065 ets Jul 29 2019 12:21:46
+  326.065 
+  326.066 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  326.069 configsip: 0, SPIWP:0xee
+  326.076 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  326.076 mode:DIO, clock div:1
+  326.076 load:0x3fff0030,len:4876
+  326.077 ho 0 tail 12 room 4
+  326.082 load:0x40078000,len:16532
+  326.083 load:0x40080400,len:3500
+  326.083 entry 0x400805b4
+  329.108 [CICLO] wifi_dhcp,65,0,2972714,-1,-1,-1,-1,2080,3002362,0,0
+  331.089 ets Jul 29 2019 12:21:46
+  331.089 
+  331.089 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  331.090 configsip: 0, SPIWP:0xee
+  331.100 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  331.100 mode:DIO, clock div:1
+  331.101 load:0x3fff0030,len:4876
+  331.101 ho 0 tail 12 room 4
+  331.106 load:0x40078000,len:16532
+  331.106 load:0x40080400,len:3500
+  331.107 entry 0x400805b4
+  334.132 [CICLO] wifi_dhcp,66,0,2972713,-1,-1,-1,-1,2081,3002367,0,0
+  336.109 ets Jul 29 2019 12:21:46
+  336.109 
+  336.110 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  336.110 configsip: 0, SPIWP:0xee
+  336.121 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  336.121 mode:DIO, clock div:1
+  336.121 load:0x3fff0030,len:4876
+  336.121 ho 0 tail 12 room 4
+  336.126 load:0x40078000,len:16532
+  336.127 load:0x40080400,len:3500
+  336.127 entry 0x400805b4
+  339.153 [CICLO] wifi_dhcp,67,0,2972714,-1,-1,-1,-1,2078,3002358,0,0
+  341.129 ets Jul 29 2019 12:21:46
+  341.132 
+  341.132 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  341.132 configsip: 0, SPIWP:0xee
+  341.140 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  341.141 mode:DIO, clock div:1
+  341.141 load:0x3fff0030,len:4876
+  341.141 ho 0 tail 12 room 4
+  341.147 load:0x40078000,len:16532
+  341.147 load:0x40080400,len:3500
+  341.147 entry 0x400805b4
+  344.172 [CICLO] wifi_dhcp,68,0,2972713,-1,-1,-1,-1,2082,3002372,0,0
+  346.150 ets Jul 29 2019 12:21:46
+  346.150 
+  346.150 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  346.150 configsip: 0, SPIWP:0xee
+  346.161 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  346.161 mode:DIO, clock div:1
+  346.161 load:0x3fff0030,len:4876
+  346.161 ho 0 tail 12 room 4
+  346.167 load:0x40078000,len:16532
+  346.167 load:0x40080400,len:3500
+  346.167 entry 0x400805b4
+  349.193 [CICLO] wifi_dhcp,69,0,2972714,-1,-1,-1,-1,2078,3002362,0,0
+  351.170 ets Jul 29 2019 12:21:46
+  351.171 
+  351.171 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  351.171 configsip: 0, SPIWP:0xee
+  351.182 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  351.182 mode:DIO, clock div:1
+  351.182 load:0x3fff0030,len:4876
+  351.182 ho 0 tail 12 room 4
+  351.188 load:0x40078000,len:16532
+  351.188 load:0x40080400,len:3500
+  351.188 entry 0x400805b4
+  354.213 [CICLO] wifi_dhcp,70,0,2972714,-1,-1,-1,-1,2079,3002371,0,0
+  356.191 ets Jul 29 2019 12:21:46
+  356.191 
+  356.191 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  356.191 configsip: 0, SPIWP:0xee
+  356.202 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  356.202 mode:DIO, clock div:1
+  356.202 load:0x3fff0030,len:4876
+  356.202 ho 0 tail 12 room 4
+  356.208 load:0x40078000,len:16532
+  356.208 load:0x40080400,len:3500
+  356.208 entry 0x400805b4
+  359.234 [CICLO] wifi_dhcp,71,0,2972714,-1,-1,-1,-1,2081,3002363,0,0
+  361.211 ets Jul 29 2019 12:21:46
+  361.211 
+  361.211 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  361.211 configsip: 0, SPIWP:0xee
+  361.222 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  361.222 mode:DIO, clock div:1
+  361.222 load:0x3fff0030,len:4876
+  361.222 ho 0 tail 12 room 4
+  361.228 load:0x40078000,len:16532
+  361.228 load:0x40080400,len:3500
+  361.228 entry 0x400805b4
+  364.254 [CICLO] wifi_dhcp,72,0,2972714,-1,-1,-1,-1,2080,3002368,0,0
+  366.232 ets Jul 29 2019 12:21:46
+  366.232 
+  366.232 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  366.232 configsip: 0, SPIWP:0xee
+  366.243 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  366.243 mode:DIO, clock div:1
+  366.243 load:0x3fff0030,len:4876
+  366.243 ho 0 tail 12 room 4
+  366.249 load:0x40078000,len:16532
+  366.249 load:0x40080400,len:3500
+  366.249 entry 0x400805b4
+  369.275 [CICLO] wifi_dhcp,73,0,2972713,-1,-1,-1,-1,2078,3002356,0,0
+  371.253 ets Jul 29 2019 12:21:46
+  371.253 
+  371.253 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  371.253 configsip: 0, SPIWP:0xee
+  371.264 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  371.264 mode:DIO, clock div:1
+  371.264 load:0x3fff0030,len:4876
+  371.264 ho 0 tail 12 room 4
+  371.270 load:0x40078000,len:16532
+  371.270 load:0x40080400,len:3500
+  371.270 entry 0x400805b4
+  374.296 [CICLO] wifi_dhcp,74,0,2972714,-1,-1,-1,-1,2080,3002358,0,0
+  376.273 ets Jul 29 2019 12:21:46
+  376.273 
+  376.273 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  376.273 configsip: 0, SPIWP:0xee
+  376.284 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  376.284 mode:DIO, clock div:1
+  376.284 load:0x3fff0030,len:4876
+  376.284 ho 0 tail 12 room 4
+  376.290 load:0x40078000,len:16532
+  376.290 load:0x40080400,len:3500
+  376.290 entry 0x400805b4
+  379.316 [CICLO] wifi_dhcp,75,0,2972713,-1,-1,-1,-1,2079,3002362,0,0
+  381.293 ets Jul 29 2019 12:21:46
+  381.293 
+  381.297 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  381.297 configsip: 0, SPIWP:0xee
+  381.304 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  381.304 mode:DIO, clock div:1
+  381.304 load:0x3fff0030,len:4876
+  381.304 ho 0 tail 12 room 4
+  381.310 load:0x40078000,len:16532
+  381.310 load:0x40080400,len:3500
+  381.310 entry 0x400805b4
+  384.336 [CICLO] wifi_dhcp,76,0,2972712,-1,-1,-1,-1,2079,3002354,0,0
+  386.313 ets Jul 29 2019 12:21:46
+  386.313 
+  386.317 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  386.318 configsip: 0, SPIWP:0xee
+  386.324 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  386.325 mode:DIO, clock div:1
+  386.325 load:0x3fff0030,len:4876
+  386.325 ho 0 tail 12 room 4
+  386.330 load:0x40078000,len:16532
+  386.331 load:0x40080400,len:3500
+  386.331 entry 0x400805b4
+  389.356 [CICLO] wifi_dhcp,77,0,2972714,-1,-1,-1,-1,2078,3002353,0,0
+  391.333 ets Jul 29 2019 12:21:46
+  391.333 
+  391.338 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  391.338 configsip: 0, SPIWP:0xee
+  391.344 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  391.345 mode:DIO, clock div:1
+  391.345 load:0x3fff0030,len:4876
+  391.345 ho 0 tail 12 room 4
+  391.350 load:0x40078000,len:16532
+  391.350 load:0x40080400,len:3500
+  391.350 entry 0x400805b4
+  394.376 [CICLO] wifi_dhcp,78,0,2972713,-1,-1,-1,-1,2077,3002360,0,0
+  396.354 ets Jul 29 2019 12:21:46
+  396.354 
+  396.358 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  396.358 configsip: 0, SPIWP:0xee
+  396.365 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  396.365 mode:DIO, clock div:1
+  396.365 load:0x3fff0030,len:4876
+  396.365 ho 0 tail 12 room 4
+  396.371 load:0x40078000,len:16532
+  396.371 load:0x40080400,len:3500
+  396.371 entry 0x400805b4
+  399.397 [CICLO] wifi_dhcp,79,0,2972714,-1,-1,-1,-1,2079,3002359,0,0

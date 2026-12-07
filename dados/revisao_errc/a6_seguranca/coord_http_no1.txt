@@ -1,0 +1,139 @@
+    0.018 ets Jul 29 2019 12:21:46
+    0.018 
+    0.018 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.018 configsip: 0, SPIWP:0xee
+    0.029 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.029 mode:DIO, clock div:1
+    0.029 load:0x3fff0030,len:4876
+    0.029 ho 0 tail 12 room 4
+    0.035 load:0x40078000,len:16532
+    0.035 load:0x40080400,len:3500
+    0.035 entry 0x400805b4
+    3.713 [ASSOC] conectado=1 em 1245930 us; authmode=3 (3=WPA2, 6=WPA3, 7=WPA2/WPA3); rssi=-55
+    3.719 [FASE] nome,enviados,ack,conf,conf_media_us,conf_max_us
+    3.719 [REQ] tipo,i,ok,conectar_us,total_us,bytes,heap_min_cliente
+   33.717 [FASE] so_espnow_1,118,118,118,5980,12099
+   33.751 [REQ] http,0,1,15693,31772,126,220984
+   34.781 [REQ] http,1,1,7075,23071,126,220984
+   35.818 [REQ] http,2,1,10928,34406,126,220984
+   36.848 [REQ] http,3,1,8268,29448,126,220984
+   37.874 [REQ] http,4,1,8542,24279,126,220984
+   38.898 [REQ] http,5,1,6657,22001,126,220984
+   39.928 [REQ] http,6,1,10645,28501,126,220984
+   40.954 [REQ] http,7,1,8668,24455,126,220984
+   41.980 [REQ] http,8,1,10263,24438,126,220984
+   43.004 [REQ] http,9,1,8414,21750,126,220984
+   44.036 [REQ] http,10,1,10378,30513,126,220984
+   45.063 [REQ] http,11,1,6529,24359,126,220984
+   46.086 [REQ] http,12,1,6421,21790,126,220984
+   47.114 [REQ] http,13,1,8526,26034,126,220984
+   48.143 [REQ] http,14,1,6437,27207,126,220984
+   49.169 [REQ] http,15,1,8114,24455,126,220984
+   50.196 [REQ] http,16,1,9957,25089,126,220984
+   51.221 [REQ] http,17,1,8052,22971,126,220984
+   52.245 [REQ] http,18,1,6735,22043,126,220984
+   53.268 [REQ] http,19,1,6718,21274,126,220984
+   54.292 [REQ] http,20,1,7071,22149,126,220984
+   55.316 [REQ] http,21,1,6982,22330,126,220984
+   56.341 [REQ] http,22,1,7046,23158,126,220984
+   57.363 [REQ] http,23,1,6682,20192,126,220984
+   58.390 [REQ] http,24,1,10121,25443,126,220984
+   59.412 [REQ] http,25,1,6575,20463,126,220984
+   60.436 [REQ] http,26,1,7540,22277,126,220984
+   61.496 [REQ] http,27,1,30413,58434,126,220984
+   62.520 [REQ] http,28,1,6157,23154,126,220984
+   63.547 [REQ] http,29,1,8370,23684,126,220984
+   64.546 [FASE] http,120,120,120,5982,15066
+   64.559 [ 64227][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   64.567 [ 64237][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   64.570 [REQ] https,0,0,23990,23994,0,220984
+   65.583 [ 65250][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   65.590 [ 65261][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   65.594 [REQ] https,1,0,23822,23826,0,220984
+   66.608 [ 66276][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   66.616 [ 66286][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   66.619 [REQ] https,2,0,25275,25279,0,220984
+   67.634 [ 67302][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   67.642 [ 67312][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   67.645 [REQ] https,3,0,26231,26235,0,220984
+   68.658 [ 68326][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   68.665 [ 68336][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   68.669 [REQ] https,4,0,23971,23975,0,220984
+   69.683 [ 69350][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   69.690 [ 69361][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   69.693 [REQ] https,5,0,24843,24847,0,220984
+   70.707 [ 70375][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   70.715 [ 70386][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   70.718 [REQ] https,6,0,24702,24706,0,220984
+   71.731 [ 71399][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   71.739 [ 71410][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   71.742 [REQ] https,7,0,23711,23715,0,220984
+   72.756 [ 72424][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   72.763 [ 72434][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   72.766 [REQ] https,8,0,23923,23927,0,220984
+   73.781 [ 73449][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   73.788 [ 73459][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   73.792 [REQ] https,9,0,24989,24993,0,220984
+   74.804 [ 74472][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   74.812 [ 74483][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   74.815 [REQ] https,10,0,23592,23596,0,220984
+   75.828 [ 75496][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   75.836 [ 75507][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   75.839 [REQ] https,11,0,23546,23550,0,220984
+   76.851 [ 76519][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   76.859 [ 76530][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   76.862 [REQ] https,12,0,23668,23672,0,220984
+   77.876 [ 77544][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   77.883 [ 77554][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   77.887 [REQ] https,13,0,23966,23970,0,220984
+   78.901 [ 78569][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   78.909 [ 78579][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   78.912 [REQ] https,14,0,25474,25478,0,220984
+   79.924 [ 79592][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   79.932 [ 79603][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   79.946 [REQ] https,15,0,23793,23797,0,220984
+   80.949 [ 80617][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   80.957 [ 80627][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   80.960 [REQ] https,16,0,24518,24522,0,220984
+   81.978 [ 81646][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   81.986 [ 81656][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   81.989 [REQ] https,17,0,29413,29417,0,220984
+   83.004 [ 82672][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   83.012 [ 82683][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   83.015 [REQ] https,18,0,26785,26789,0,220984
+   84.028 [ 83696][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   84.036 [ 83707][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   84.039 [REQ] https,19,0,23723,23727,0,220984
+   85.052 [ 84720][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   85.060 [ 84731][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   85.063 [REQ] https,20,0,23766,23770,0,220984
+   86.076 [ 85744][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   86.084 [ 85755][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   86.087 [REQ] https,21,0,23593,23597,0,220984
+   87.100 [ 86768][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   87.108 [ 86779][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   87.111 [REQ] https,22,0,23665,23669,0,220984
+   88.125 [ 87794][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   88.133 [ 87804][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   88.137 [REQ] https,23,0,24999,25003,0,220984
+   89.149 [ 88817][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   89.157 [ 88828][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   89.160 [REQ] https,24,0,23579,23583,0,220984
+   90.172 [ 89840][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   90.180 [ 89851][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   90.183 [REQ] https,25,0,23631,23635,0,220984
+   91.196 [ 90864][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   91.204 [ 90875][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   91.207 [REQ] https,26,0,23858,23862,0,220984
+   92.220 [ 91888][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   92.228 [ 91899][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   92.231 [REQ] https,27,0,23806,23810,0,220984
+   93.244 [ 92912][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   93.252 [ 92923][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   93.255 [REQ] https,28,0,23778,23782,0,220984
+   94.268 [ 93937][E][ssl_client.cpp:157] start_ssl_client(): socket error on fd 48, errno: 104, "Connection reset by peer"
+   94.276 [ 93947][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+   94.279 [REQ] https,29,0,23983,23987,0,220984
+   95.279 [FASE] https,120,120,120,6286,29417
+  125.279 [FASE] so_espnow_2,117,117,117,6250,30006
+  125.279 [FIM]

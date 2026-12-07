@@ -1,0 +1,27 @@
+    0.016 ets Jul 29 2019 12:21:46
+    0.016 
+    0.016 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.016 configsip: 0, SPIWP:0xee
+    0.027 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.027 mode:DIO, clock div:2
+    0.027 load:0x3fff0030,len:4640
+    0.031 load:0x40078000,len:15632
+    0.031 load:0x40080400,len:3164
+    0.031 entry 0x4008059c
+    0.672 
+    0.673 [BOOT] coord_rx lr_sta=0 ble_scan=0 mula=0 alcance=0 heap=204624
+    1.018 [WIFI] canal 1, MAC AP 88:57:21:70:93:71, MAC STA 00:00:00:00:00:00, ESP-NOW v2
+    1.186 [BLE] controlador: 1 heap=126184
+    1.187 [BLE] anuncio da mula: 0
+    1.187 [PRONTO] heap=126116
+   10.458 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=126184 heap_min=125908
+   20.458 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=126184 heap_min=125744
+   30.458 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=126184 heap_min=125388
+   40.457 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=126184 heap_min=125388
+   50.457 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=126184 heap_min=125388
+   60.457 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=126184 heap_min=125388
+   70.457 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=126184 heap_min=125388
+   80.457 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=126184 heap_min=125388
+   90.456 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=126184 heap_min=125388
+  100.456 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=126184 heap_min=125388
+  110.456 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=126184 heap_min=125388

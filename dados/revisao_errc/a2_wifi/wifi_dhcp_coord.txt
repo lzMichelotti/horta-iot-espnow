@@ -1,0 +1,73 @@
+    0.016 ets Jul 29 2019 12:21:46
+    0.016 
+    0.017 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.017 configsip: 0, SPIWP:0xee
+    0.027 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.027 mode:DIO, clock div:2
+    0.027 load:0x3fff0030,len:4640
+    0.031 load:0x40078000,len:15632
+    0.031 load:0x40080400,len:3164
+    0.031 entry 0x4008059c
+    0.616 
+    0.616 [BOOT] coord_rx lr_sta=0 ble_scan=0 mula=0 alcance=0 heap=264140
+    0.923 [WIFI] canal 1, MAC AP 88:57:21:70:93:71, MAC STA 00:00:00:00:00:00, ESP-NOW v2
+    0.924 [PRONTO] heap=205732
+    6.628 [RX] udp,1,0,1,1,6235158
+   10.404 [EST] validas=1 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=1 http=0 ble=0 ble26=0 clientes=0 heap=205492 heap_min=198220
+   11.631 [RX] udp,2,0,1,1,11238381
+   16.716 [RX] udp,3,0,1,1,16323250
+   20.403 [EST] validas=3 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=3 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+   21.650 [RX] udp,4,0,1,1,21254369
+   26.656 [RX] udp,5,0,1,1,26263252
+   30.403 [EST] validas=5 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=5 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+   31.674 [RX] udp,6,0,1,1,31276370
+   36.678 [RX] udp,7,0,1,1,36285252
+   40.403 [EST] validas=7 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=7 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+   41.675 [RX] udp,8,0,1,1,41282370
+   46.683 [RX] udp,9,0,1,1,46291250
+   50.402 [EST] validas=9 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=9 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+   51.682 [RX] udp,10,0,1,1,51290463
+   56.692 [RX] udp,11,0,1,1,56300479
+   60.402 [EST] validas=11 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=11 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+   61.700 [RX] udp,12,0,1,1,61308369
+   66.715 [RX] udp,13,0,1,1,66323252
+   70.402 [EST] validas=13 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=13 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+   71.730 [RX] udp,14,0,1,1,71338374
+   76.731 [RX] udp,15,0,1,1,76339252
+   80.402 [EST] validas=15 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=15 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+   81.742 [RX] udp,16,0,1,1,81350597
+   86.743 [RX] udp,17,0,1,1,86352252
+   90.403 [EST] validas=17 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=17 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+   91.748 [RX] udp,18,0,1,1,91357369
+   96.751 [RX] udp,19,0,1,1,96360252
+  100.402 [EST] validas=19 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=19 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+  101.758 [RX] udp,20,0,1,1,101367369
+  106.769 [RX] udp,21,0,1,1,106378251
+  110.402 [EST] validas=21 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=21 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+  111.770 [RX] udp,22,0,1,1,111379369
+  116.773 [RX] udp,23,0,1,1,116382252
+  120.402 [EST] validas=23 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=23 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+  121.790 [RX] udp,24,0,1,1,121399369
+  126.798 [RX] udp,25,0,1,1,126406252
+  130.402 [EST] validas=25 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=25 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+  131.800 [RX] udp,26,0,1,1,131409772
+  136.823 [RX] udp,27,0,1,1,136433250
+  140.402 [EST] validas=27 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=27 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+  141.806 [RX] udp,28,0,1,1,141416373
+  146.827 [RX] udp,29,0,1,1,146437249
+  150.402 [EST] validas=29 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=29 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+  151.826 [RX] udp,30,0,1,1,151436369
+  156.827 [RX] udp,31,0,1,1,156437252
+  160.402 [EST] validas=31 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=31 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+  161.836 [RX] udp,32,0,1,1,161446369
+  166.851 [RX] udp,33,0,1,1,166461250
+  170.402 [EST] validas=33 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=33 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+  171.862 [RX] udp,34,0,1,1,171472369
+  176.871 [RX] udp,35,0,1,1,176481711
+  180.402 [EST] validas=35 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=35 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+  181.881 [RX] udp,36,0,1,1,181491498
+  186.880 [RX] udp,37,0,1,1,186491251
+  190.403 [EST] validas=37 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=37 http=0 ble=0 ble26=0 clientes=0 heap=205496 heap_min=198132
+  191.885 [RX] udp,38,0,1,1,191496374
+  196.914 [RX] udp,39,0,1,1,196525250
+  200.022 #RTS ativo (EN=0)

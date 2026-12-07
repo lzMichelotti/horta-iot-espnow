@@ -1,0 +1,48 @@
+    0.018 ets Jul 29 2019 12:21:46
+    0.018 
+    0.018 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.018 configsip: 0, SPIWP:0xee
+    0.029 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.029 mode:DIO, clock div:2
+    0.029 load:0x3fff0030,len:4640
+    0.033 load:0x40078000,len:15632
+    0.034 load:0x40080400,len:3164
+    0.034 entry 0x4008059c
+    0.649 
+    0.649 [BOOT] coord_https heap=281976
+    1.011 [WIFI] softAP=1 authmode=3 (3=WPA2_PSK, 6=WPA3_PSK, 7=WPA2_WPA3_PSK) pmf_req=0 heap=226260
+    1.021 [HTTP] servidor na porta 80; heap=225404
+    1.022 [HTTPS] httpd_ssl_start=ESP_OK em 2931 us; cert=ECDSA-P256; heap antes=225404 depois=210024 (custo 15380 B)
+    1.022 [PRONTO]
+   10.436 [EST] validas=26 invalidas=0 conf=26 https=0 tls=0 http=0 clientes=1 heap=207556 heap_min=202508 maior_bloco=110580
+   20.436 [EST] validas=65 invalidas=0 conf=65 https=0 tls=0 http=0 clientes=1 heap=207568 heap_min=202508 maior_bloco=110580
+   30.437 [EST] validas=105 invalidas=0 conf=105 https=0 tls=0 http=0 clientes=1 heap=207568 heap_min=202508 maior_bloco=110580
+   40.438 [EST] validas=143 invalidas=0 conf=143 https=0 tls=0 http=7 clientes=1 heap=205216 heap_min=198948 maior_bloco=110580
+   50.441 [EST] validas=183 invalidas=0 conf=183 https=0 tls=0 http=17 clientes=1 heap=202876 heap_min=196824 maior_bloco=110580
+   60.441 [EST] validas=222 invalidas=0 conf=222 https=0 tls=0 http=26 clientes=1 heap=202876 heap_min=196784 maior_bloco=110580
+   70.440 [EST] validas=259 invalidas=0 conf=259 https=2 tls=2 http=30 clientes=1 heap=160460 heap_min=154804 maior_bloco=94196
+   80.441 [EST] validas=296 invalidas=0 conf=296 https=6 tls=6 http=30 clientes=1 heap=162088 heap_min=154636 maior_bloco=94196
+   90.441 [EST] validas=334 invalidas=0 conf=334 https=10 tls=10 http=30 clientes=1 heap=160488 heap_min=150528 maior_bloco=94196
+  100.494 [EST] validas=370 invalidas=0 conf=370 https=14 tls=14 http=30 clientes=1 heap=158840 heap_min=150528 maior_bloco=94196
+  110.695 [EST] validas=409 invalidas=0 conf=409 https=18 tls=18 http=30 clientes=1 heap=158612 heap_min=150528 maior_bloco=94196
+  120.933 [EST] validas=447 invalidas=0 conf=447 https=22 tls=22 http=30 clientes=1 heap=158608 heap_min=150528 maior_bloco=94196
+  131.170 [EST] validas=486 invalidas=0 conf=486 https=26 tls=26 http=30 clientes=1 heap=158620 heap_min=150528 maior_bloco=94196
+  141.170 [EST] validas=523 invalidas=0 conf=523 https=30 tls=30 http=30 clientes=1 heap=202912 heap_min=150528 maior_bloco=110580
+  151.170 [EST] validas=562 invalidas=0 conf=562 https=30 tls=30 http=30 clientes=1 heap=202912 heap_min=150528 maior_bloco=110580
+  161.170 [EST] validas=601 invalidas=0 conf=601 https=30 tls=30 http=30 clientes=1 heap=202912 heap_min=150528 maior_bloco=110580
+  171.170 [EST] validas=640 invalidas=0 conf=640 https=30 tls=30 http=30 clientes=1 heap=203432 heap_min=150528 maior_bloco=110580
+  181.170 [EST] validas=679 invalidas=0 conf=679 https=30 tls=30 http=30 clientes=1 heap=206032 heap_min=150528 maior_bloco=110580
+  191.169 [EST] validas=718 invalidas=0 conf=718 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  201.169 [EST] validas=757 invalidas=0 conf=757 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  211.169 [EST] validas=796 invalidas=0 conf=796 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  221.169 [EST] validas=835 invalidas=0 conf=835 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  231.169 [EST] validas=874 invalidas=0 conf=874 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  241.168 [EST] validas=913 invalidas=0 conf=913 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  251.169 [EST] validas=952 invalidas=0 conf=952 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  261.168 [EST] validas=991 invalidas=0 conf=991 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  271.169 [EST] validas=1031 invalidas=0 conf=1031 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  281.169 [EST] validas=1070 invalidas=0 conf=1070 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  291.168 [EST] validas=1109 invalidas=0 conf=1109 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  301.168 [EST] validas=1148 invalidas=0 conf=1148 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  311.168 [EST] validas=1187 invalidas=0 conf=1187 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580
+  321.168 [EST] validas=1226 invalidas=0 conf=1226 https=30 tls=30 http=30 clientes=1 heap=206844 heap_min=150528 maior_bloco=110580

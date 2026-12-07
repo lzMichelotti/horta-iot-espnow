@@ -1,0 +1,27 @@
+    0.017 ets Jul 29 2019 12:21:46
+    0.017 
+    0.018 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.018 configsip: 0, SPIWP:0xee
+    0.029 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.029 mode:DIO, clock div:2
+    0.029 load:0x3fff0030,len:4640
+    0.033 load:0x40078000,len:15632
+    0.033 load:0x40080400,len:3164
+    0.033 entry 0x4008059c
+    0.649 
+    0.650 [BOOT] coord_https heap=281976
+    0.947 [WIFI] softAP=1 authmode=3 (3=WPA2_PSK, 6=WPA3_PSK, 7=WPA2_WPA3_PSK) pmf_req=0 heap=226252
+    0.957 [HTTP] servidor na porta 80; heap=225396
+    0.958 [HTTPS] httpd_ssl_start=ESP_OK em 3273 us; cert=RSA-2048; heap antes=225396 depois=207956 (custo 17440 B)
+    0.958 [PRONTO]
+   10.437 [EST] validas=27 invalidas=0 conf=27 https=0 tls=0 http=0 clientes=1 heap=205500 heap_min=200044 maior_bloco=110580
+   20.437 [EST] validas=66 invalidas=0 conf=66 https=0 tls=0 http=0 clientes=1 heap=205500 heap_min=200044 maior_bloco=110580
+   30.437 [EST] validas=105 invalidas=0 conf=105 https=0 tls=0 http=0 clientes=1 heap=205500 heap_min=200044 maior_bloco=110580
+   40.437 [EST] validas=144 invalidas=0 conf=144 https=0 tls=0 http=7 clientes=1 heap=203152 heap_min=197108 maior_bloco=110580
+   50.438 [EST] validas=183 invalidas=0 conf=183 https=0 tls=0 http=17 clientes=1 heap=200808 heap_min=194740 maior_bloco=110580
+   60.439 [EST] validas=222 invalidas=0 conf=222 https=0 tls=0 http=26 clientes=1 heap=200808 heap_min=194740 maior_bloco=110580
+   70.440 [EST] validas=259 invalidas=0 conf=259 https=2 tls=2 http=30 clientes=1 heap=155356 heap_min=150596 maior_bloco=94196
+   80.440 [EST] validas=294 invalidas=0 conf=294 https=7 tls=7 http=30 clientes=1 heap=154404 heap_min=150596 maior_bloco=94196
+   90.441 [EST] validas=330 invalidas=0 conf=330 https=11 tls=11 http=30 clientes=1 heap=200848 heap_min=150596 maior_bloco=110580
+  100.441 [EST] validas=365 invalidas=0 conf=365 https=15 tls=15 http=30 clientes=1 heap=200848 heap_min=150596 maior_bloco=110580
+  110.616 [EST] validas=400 invalidas=0 conf=400 https=19 tls=19 http=30 clientes=1 heap=153156 heap_min=150488 maior_bloco=94196

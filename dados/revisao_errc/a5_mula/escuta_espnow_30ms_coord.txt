@@ -1,0 +1,133 @@
+    0.015 ets Jul 29 2019 12:21:46
+    0.015 
+    0.015 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.015 configsip: 0, SPIWP:0xee
+    0.026 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.026 mode:DIO, clock div:2
+    0.026 load:0x3fff0030,len:4640
+    0.030 load:0x40078000,len:15632
+    0.030 load:0x40080400,len:3164
+    0.030 entry 0x4008059c
+    0.615 
+    0.615 [BOOT] coord_rx lr_sta=0 ble_scan=0 mula=1 alcance=0 heap=264132
+    0.922 [WIFI] canal 1, MAC AP 88:57:21:70:93:71, MAC STA 00:00:00:00:00:00, ESP-NOW v2
+    0.922 [PRONTO] heap=205652
+    1.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=205388 sinais=48
+    2.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205664 heap_min=205368 sinais=147
+    3.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=205072 sinais=246
+    4.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=205072 sinais=345
+    5.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=205072 sinais=444
+    6.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205664 heap_min=205072 sinais=543
+    7.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=205072 sinais=642
+    8.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=205072 sinais=741
+    9.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=205072 sinais=840
+   10.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205664 heap_min=205072 sinais=939
+   11.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=1038
+   12.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=1137
+   13.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=1236
+   14.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=1335
+   15.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=1434
+   16.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=1533
+   17.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=1632
+   18.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=1731
+   19.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=1830
+   20.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=1929
+   21.404 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=2028
+   22.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=2127
+   23.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=2226
+   24.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=2325
+   25.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=2424
+   26.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=2523
+   27.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=2622
+   28.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=2721
+   29.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=2820
+   30.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=2919
+   31.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=3018
+   32.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=3117
+   33.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=3216
+   34.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=3315
+   35.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=3414
+   36.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=3513
+   37.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=3612
+   38.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=3711
+   39.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=3810
+   40.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=3909
+   41.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=4008
+   42.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=4107
+   43.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=4206
+   44.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=4305
+   45.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=4404
+   46.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=4503
+   47.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=4602
+   48.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=4701
+   49.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=4800
+   50.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=4899
+   51.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=4998
+   52.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=5097
+   53.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=5196
+   54.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=5295
+   55.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=5394
+   56.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=5493
+   57.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=5592
+   58.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=5691
+   59.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=5790
+   60.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=5889
+   61.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=5988
+   62.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=6087
+   63.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=6186
+   64.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=6285
+   65.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=6384
+   66.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=6483
+   67.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=6582
+   68.403 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=6681
+   69.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=6780
+   70.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=6879
+   71.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=6978
+   72.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=7077
+   73.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=7176
+   74.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=7275
+   75.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=7374
+   76.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=7473
+   77.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=7572
+   78.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=7671
+   79.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=7770
+   80.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=7869
+   81.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=7968
+   82.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=8067
+   83.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=8166
+   84.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=8265
+   85.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=8364
+   86.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=8463
+   87.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=8562
+   88.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=8661
+   89.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=8760
+   90.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=8859
+   91.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=8958
+   92.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=9057
+   93.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=9156
+   94.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=9255
+   95.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=9354
+   96.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=9453
+   97.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=9552
+   98.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=9651
+   99.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=9750
+  100.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=9849
+  101.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=9948
+  102.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=10047
+  103.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=10146
+  104.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=10245
+  105.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=10344
+  106.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=10443
+  107.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=10542
+  108.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=10641
+  109.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=10740
+  110.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=10839
+  111.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=10938
+  112.401 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=11037
+  113.401 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=11136
+  114.402 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=11235
+  115.401 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205260 heap_min=204536 sinais=11334
+  116.401 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=11433
+  117.401 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=11532
+  118.401 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=11631
+  119.401 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=0 clientes=0 heap=205652 heap_min=204536 sinais=11730

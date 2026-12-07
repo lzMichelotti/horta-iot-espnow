@@ -1,0 +1,21 @@
+    0.018 ets Jul 29 2019 12:21:46
+    0.018 
+    0.019 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.019 configsip: 0, SPIWP:0xee
+    0.030 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.030 mode:DIO, clock div:1
+    0.031 load:0x3fff0030,len:4876
+    0.031 ho 0 tail 12 room 4
+    0.035 load:0x40078000,len:16532
+    0.035 load:0x40080400,len:3500
+    0.035 entry 0x400805b4
+   12.331 [ATAQUE] inicio: boot atual do no = 28; formato: nome,bytes,enviados,ack_mac
+   17.418 [ATAQUE] S1_chave_aleatoria,42,5,5
+   22.418 [ATAQUE] S2_sem_assinatura,26,5,5
+   27.417 [ATAQUE] S3_versao_2,38,5,5
+   32.418 [ATAQUE] S4_byte_alterado,42,5,5
+   37.418 [ATAQUE] S5_repeticao_seq_antigo,42,5,5
+   42.418 [ATAQUE] S6_repeticao_boot_antigo,42,5,5
+   47.417 [ATAQUE] S7_fora_de_ordem,42,5,5
+   52.421 [ATAQUE] S8_mac_intruso,42,5,5
+   52.421 [ATAQUE] fim

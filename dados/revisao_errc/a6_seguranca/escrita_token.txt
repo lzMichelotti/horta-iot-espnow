@@ -1,0 +1,9 @@
+sem token      PUT    /api/v1/hora                             -> 401 (355 ms) {"erro":{"codigo":"nao_autorizado","mensagem":"token ausente ou invalido (Authorization: Bearer <token>)"}}
+token errado   PUT    /api/v1/hora                             -> 401 (154 ms) {"erro":{"codigo":"nao_autorizado","mensagem":"token ausente ou invalido (Authorization: Bearer <token>)"}}
+token certo    PUT    /api/v1/hora                             -> 200 (253 ms) {"hora":{"utc":"2026-11-27T13:07:57Z","valida":true,"fonte":"manual"},"ajuste_s":null}
+sem token      PATCH  /api/v1/nos/88:57:21:70:a6:ec            -> 401 (158 ms) {"erro":{"codigo":"nao_autorizado","mensagem":"token ausente ou invalido (Authorization: Bearer <token>)"}}
+token errado   PATCH  /api/v1/nos/88:57:21:70:a6:ec            -> 401 (259 ms) {"erro":{"codigo":"nao_autorizado","mensagem":"token ausente ou invalido (Authorization: Bearer <token>)"}}
+token certo    PATCH  /api/v1/nos/88:57:21:70:a6:ec            -> 200 (169 ms) {"mac":"88:57:21:70:a6:ec","nome":"horta1","cadastrado":true,"calibracao":{"solo_mv_seco":1400,"solo_mv_umido":655},"vis
+sem token      POST   /api/v1/nos/88:57:21:70:a6:ec/calibrar   -> 401 (84 ms) {"erro":{"codigo":"nao_autorizado","mensagem":"token ausente ou invalido (Authorization: Bearer <token>)"}}
+token errado   POST   /api/v1/nos/88:57:21:70:a6:ec/calibrar   -> 401 (171 ms) {"erro":{"codigo":"nao_autorizado","mensagem":"token ausente ou invalido (Authorization: Bearer <token>)"}}
+método errado  DELETE /api/v1/status                           -> 405 (40 ms) {"erro":{"codigo":"metodo_nao_permitido","mensagem":"metodo nao suportado nesta rota (veja o cabecalho Allow)"}}

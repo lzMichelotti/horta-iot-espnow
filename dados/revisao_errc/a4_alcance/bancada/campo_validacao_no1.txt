@@ -1,0 +1,33 @@
+    0.019 ets Jul 29 2019 12:21:46
+    0.019 
+    0.020 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.021 configsip: 0, SPIWP:0xee
+    0.030 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.031 mode:DIO, clock div:1
+    0.032 load:0x3fff0030,len:4876
+    0.032 ho 0 tail 12 room 4
+    0.035 load:0x40078000,len:16532
+    0.035 load:0x40080400,len:3500
+    0.035 entry 0x400805b4
+    0.472 [ALCANCE] potencia maxima de TX: 78 (0,25 dBm) = 19.50 dBm
+    0.473 [ALCANCE] pronto; ultimo ponto medido = 2. Aperte BOOT ou envie 'ponto'.
+    4.030 #CMD zerar
+    4.040 [ALCANCE] zerado
+    8.048 #CMD ponto
+   11.264 [ALCANCE] ponto=1 modo=1 ack=30/30 conf=30 rssi_conf=-52
+   14.640 [ALCANCE] ponto=1 modo=2 ack=30/30 conf=30 rssi_conf=-52
+   17.940 [ALCANCE] ponto=1 modo=3 ack=30/30 conf=30 rssi_conf=-52
+   21.479 [ALCANCE] ponto=1 modo=4 anuncios=30 (entrega contada na COORD)
+   35.006 #CMD ponto
+   38.221 [ALCANCE] ponto=2 modo=1 ack=30/30 conf=30 rssi_conf=-53
+   41.541 [ALCANCE] ponto=2 modo=2 ack=30/30 conf=30 rssi_conf=-53
+   44.795 [ALCANCE] ponto=2 modo=3 ack=30/30 conf=30 rssi_conf=-52
+   48.332 [ALCANCE] ponto=2 modo=4 anuncios=30 (entrega contada na COORD)
+   65.014 #CMD pontos
+   65.035 [PONTOS_NO] ponto,modo,ack,conf,rssi_conf
+   65.035 [PONTOS_NO] 1,1,30,30,-52
+   65.035 [PONTOS_NO] 1,2,30,30,-52
+   65.035 [PONTOS_NO] 1,3,30,30,-52
+   65.041 [PONTOS_NO] 2,1,30,30,-53
+   65.041 [PONTOS_NO] 2,2,30,30,-53
+   65.041 [PONTOS_NO] 2,3,30,30,-52

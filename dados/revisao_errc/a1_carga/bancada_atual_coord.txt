@@ -1,0 +1,163 @@
+    0.023 ets Jul 29 2019 12:21:46
+    0.023 
+    0.025 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.026 configsip: 0, SPIWP:0xee
+    0.031 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.031 mode:DIO, clock div:2
+    0.032 load:0x3fff0030,len:4640
+    0.034 load:0x40078000,len:15632
+    0.035 load:0x40080400,len:3164
+    0.035 entry 0x4008059c
+    0.655 
+    0.658 [BOOT] coordenador 8.1 - etapa 8
+    0.671 [RELOGIO] boot 41, motivo do reset 1
+    0.672 [RELOGIO] utc=invalida epoch=0 valida=0 fonte=nenhuma boot=41 desde_boot_ms=224
+    0.682 [PART] nome,tipo,subtipo,endereco,tamanho_kb
+    0.683 [PART] nvs,1,0x02,0x009000,20
+    0.683 [PART] otadata,1,0x00,0x00e000,8
+    0.693 [PART] app0,0,0x00,0x010000,2048
+    0.693 [PART] littlefs,1,0x83,0x210000,1920
+    0.693 [PART] coredump,1,0x03,0x3f0000,64
+    0.693 [MAC] STA 88:57:21:70:93:70
+    0.704 [MAC] AP  88:57:21:70:93:71
+    0.704 [BOOT] protocolo v3 (42 bytes, assinatura HMAC-SHA256 de 16)
+    0.704 [CFG] cadastro lido da NVS: 2 nos
+    0.709 [HTTP] token das rotas de escrita: NAO configurado (escritas recusadas; 'token gerar')
+    0.750 [FS] LittleFS montado: 248 KB usados de 1920 KB
+    0.750 [FS] geracao do historico: f7bd392b
+    1.063 [FS] carga: 10 segmentos, 4489 registros validos, 0 invalidos, em 306 ms
+    1.074 [FS] estado: ok (rotacoes de emergencia 0, falhas seguidas 0)
+    1.074 [ALERTA] reconstruidos do historico: 1 ativos (85 transicoes na carga); tabela de 5152 bytes
+    1.083 [ALERTA] reconstrucao: 4489 registros, 30 ms nas regras (media 6 us por registro)
+    1.084 [ALERTA] ativo,solo_seco,88:57:21:70:a6:ec,horta1
+    1.185 [WIFI] varrendo canais...
+    4.800 [WIFI] varredura: 31 redes em 3606 ms
+    4.800 [SCAN] canal,rssi_dbm,ssid
+    4.800 [SCAN] 10,-13,<rede_vizinha>
+    4.800 [SCAN] 3,-58,<rede_vizinha>
+    4.811 [SCAN] 11,-68,<rede_vizinha>
+    4.811 [SCAN] 6,-69,<rede_vizinha>
+    4.811 [SCAN] 7,-72,<rede_vizinha>
+    4.811 [SCAN] 7,-72,<rede_vizinha>
+    4.811 [SCAN] 1,-75,<rede_vizinha>
+    4.822 [SCAN] 11,-77,<rede_vizinha>
+    4.822 [SCAN] 11,-78,<rede_vizinha>
+    4.822 [SCAN] 8,-81,<rede_vizinha>
+    4.822 [SCAN] 6,-82,<rede_vizinha>
+    4.822 [SCAN] 3,-83,<rede_vizinha>
+    4.822 [SCAN] 11,-83,<rede_vizinha>
+    4.833 [SCAN] 11,-83,<rede_vizinha>
+    4.833 [SCAN] 1,-85,<rede_vizinha>
+    4.833 [SCAN] 1,-88,<rede_vizinha>
+    4.833 [SCAN] 11,-88,<rede_vizinha>
+    4.833 [SCAN] 8,-90,<rede_vizinha>
+    4.833 [SCAN] 1,-91,<rede_vizinha>
+    4.844 [SCAN] 3,-91,<rede_vizinha>
+    4.844 [SCAN] 8,-91,<rede_vizinha>
+    4.844 [SCAN] 11,-91,<rede_vizinha>
+    4.844 [SCAN] 8,-92,<rede_vizinha>
+    4.844 [SCAN] 11,-92,<rede_vizinha>
+    4.855 [SCAN] 1,-93,<rede_vizinha>
+    4.855 [SCAN] 3,-93,<rede_vizinha>
+    4.855 [SCAN] 11,-93,<rede_vizinha>
+    4.855 [SCAN] 11,-93,<rede_vizinha>
+    4.855 [SCAN] 11,-94,<rede_vizinha>
+    4.855 [SCAN] 11,-94,<rede_vizinha>
+    4.855 [SCAN] 1,-95,<rede_vizinha>
+    4.866 [WIFI] canal  1: 6 no canal, 4 sobrepostas, mais forte -58 dBm
+    4.866 [WIFI] canal  6: 2 no canal, 11 sobrepostas, mais forte -13 dBm
+    4.871 [WIFI] canal 11: 12 no canal, 7 sobrepostas, mais forte -13 dBm
+    5.080 [WIFI] SoftAP "horta-coord" canal 1, MAC AP 88:57:21:70:93:71, IP 192.168.4.1
+    5.091 [ESPNOW] pronto: versao 2, fila de 16 itens (272 bytes cada)
+    5.091 [HTTP] servidor na porta 80: http://192.168.4.1/api/v1/status
+    5.091 [HTTP] metodo,uri,codigo,bytes,us
+    5.102 [BOOT] carga+alertas 367 ms; radio pronto em 4634 ms; HTTP pronto em 4650 ms (millis desde o boot)
+    5.113 [CSV] t_ms,mac,nome,rssi,ruido,len,validacao,classe,perdidos,boot,seq,temp_c100,ur_c100,solo_mv,alim_mv,estados,motivo_boot,acordado_ant_ms,tent_ant,flags,idade_s,conf
+    5.125 [RESUMO] t_ms,mac,nome,recebidos,rejeitados,aceitos,perdidos,descartados,reinicios,sem_ack,entrega_pct,rssi_medio,rssi_min,rssi_max,fora_de_ordem
+   10.834 [CSV] 10387,88:57:21:70:a6:ec,horta1,-55,-96,42,nenhuma,fora_de_ordem,0,24,1,2747,4904,2061,320,0,8,833,3,18,0,23:422
+   10.843 [CSV] 10393,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,reinicio,0,24,0,2746,4888,2060,325,0,1,0,0,24,10,23:422
+   10.915 [FS] gravado,10,259,61187
+   10.915 [CSV] 10468,88:57:21:70:a6:ec,horta1,-55,-96,42,nenhuma,novo,0,24,1,2747,4904,2061,320,0,8,833,3,18,0,24:0
+   10.953 [FS] gravado,10,260,43916
+   20.817 [CSV] 20372,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,2,2756,4906,2063,314,0,8,586,1,16,0,24:1
+   20.866 [FS] gravado,10,261,53879
+   30.803 [CSV] 30357,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,3,2754,4886,2056,322,0,8,581,1,16,0,24:2
+   30.854 [FS] gravado,10,262,56171
+   40.795 [CSV] 40349,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,4,2749,4802,2060,324,0,8,581,1,16,0,24:3
+   40.843 [FS] gravado,10,263,53829
+   50.780 [CSV] 50335,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,5,2759,4827,2063,325,0,8,584,1,16,0,24:4
+   50.826 [FS] gravado,10,264,51233
+   60.445 [RESUMO] 60002,88:57:21:70:a6:ec,horta1,7,0,6,0,0,1,2,100.00,-54.0,-55,-53,1
+   60.773 [CSV] 60329,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,6,2764,4856,2064,324,0,8,581,1,16,0,24:5
+   60.822 [FS] gravado,10,265,54042
+   70.762 [CSV] 70317,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,7,2768,4881,2060,322,0,8,581,1,16,0,24:6
+   70.813 [FS] gravado,10,266,56453
+   80.756 [CSV] 80311,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,8,2760,4887,2064,323,0,8,581,1,16,0,24:7
+   80.810 [FS] gravado,10,267,59482
+   90.741 [CSV] 90296,88:57:21:70:a6:ec,horta1,-52,-96,42,nenhuma,novo,0,24,9,2749,4898,2062,320,0,8,582,1,16,1,24:8
+   90.798 [FS] gravado,10,268,62870
+  100.727 [CSV] 100283,88:57:21:70:a6:ec,horta1,-55,-96,42,nenhuma,novo,0,24,10,2748,4932,2060,322,0,8,581,1,16,0,24:9
+  100.778 [FS] gravado,10,269,56016
+  110.718 [CSV] 110274,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,11,2748,4910,2062,322,0,8,582,1,16,0,24:10
+  110.772 [FS] gravado,10,270,59187
+  120.442 [RESUMO] 120001,88:57:21:70:a6:ec,horta1,13,0,12,0,0,1,2,100.00,-53.8,-55,-52,1
+  120.702 [CSV] 120259,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,12,2757,4942,2060,322,0,8,582,1,16,0,24:11
+  120.964 [FS] gravado,10,271,266861
+  130.687 [CSV] 130243,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,13,2761,4973,2061,321,0,8,581,1,16,0,24:12
+  130.735 [FS] gravado,10,272,53795
+  140.669 [CSV] 140226,88:57:21:70:a6:ec,horta1,-52,-96,42,nenhuma,novo,0,24,14,2763,4980,2060,323,0,8,582,1,16,0,24:13
+  140.718 [FS] gravado,10,273,54602
+  150.665 [CSV] 150222,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,15,2753,4923,2062,321,0,8,581,1,16,0,24:14
+  150.709 [FS] gravado,10,274,49489
+  160.650 [CSV] 160207,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,16,2748,4891,2062,314,0,8,581,1,16,0,24:15
+  160.700 [FS] gravado,10,275,55150
+  170.642 [CSV] 170199,88:57:21:70:a6:ec,horta1,-48,-96,42,nenhuma,novo,0,24,17,2750,4877,2062,324,0,8,583,1,16,0,24:16
+  170.694 [FS] gravado,10,276,57810
+  180.442 [RESUMO] 180002,88:57:21:70:a6:ec,horta1,19,0,18,0,0,1,2,100.00,-53.4,-55,-48,1
+  180.627 [CSV] 180185,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,18,2752,4860,2056,327,0,8,584,1,16,0,24:17
+  180.684 [FS] gravado,10,277,62693
+  190.613 [CSV] 190170,88:57:21:70:a6:ec,horta1,-48,-96,42,nenhuma,novo,0,24,19,2754,4848,2062,322,0,8,582,1,16,0,24:18
+  190.671 [FS] gravado,10,278,63926
+  200.597 [CSV] 200156,88:57:21:70:a6:ec,horta1,-55,-96,42,nenhuma,novo,0,24,20,2753,4850,2066,323,0,8,583,1,16,0,24:19
+  200.656 [FS] gravado,10,279,63720
+  210.589 [CSV] 210147,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,21,2754,4842,2056,319,0,8,584,1,16,0,24:20
+  210.641 [FS] gravado,10,280,56813
+  220.575 [CSV] 220134,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,22,2751,4820,2062,324,0,8,589,1,16,0,24:21
+  220.624 [FS] gravado,10,281,54345
+  230.566 [CSV] 230125,88:57:21:70:a6:ec,horta1,-52,-96,42,nenhuma,novo,0,24,23,2748,4841,2063,321,0,8,581,1,16,0,24:22
+  230.626 [FS] gravado,10,282,64994
+  240.441 [RESUMO] 240002,88:57:21:70:a6:ec,horta1,25,0,24,0,0,1,2,100.00,-53.2,-55,-48,1
+  240.560 [CSV] 240119,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,24,2753,4882,2058,323,0,8,581,1,16,0,24:23
+  240.622 [FS] gravado,10,283,67602
+  250.551 [CSV] 250111,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,25,2752,4866,2059,319,0,8,582,1,16,0,24:24
+  250.614 [FS] gravado,10,284,67692
+  260.533 [CSV] 260093,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,26,2755,4920,2058,328,0,8,589,1,16,0,24:25
+  260.593 [FS] gravado,10,285,64903
+  270.520 [CSV] 270079,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,27,2751,4885,2064,322,0,8,581,1,16,0,24:26
+  270.798 [FS] gravado,10,286,283164
+  280.509 [CSV] 280069,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,28,2746,4837,2063,323,0,8,581,1,16,0,24:27
+  280.568 [FS] gravado,10,287,63805
+  290.495 [CSV] 290055,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,29,2746,4807,2062,323,0,8,582,1,16,0,24:28
+  290.544 [FS] gravado,10,288,53905
+  300.440 [RESUMO] 300002,88:57:21:70:a6:ec,horta1,31,0,30,0,0,1,2,100.00,-53.2,-55,-48,1
+  300.485 [CSV] 300045,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,24,30,2748,4781,2058,322,0,8,582,1,16,0,24:29
+  300.540 [FS] gravado,10,289,60030
+  310.468 [CSV] 310028,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,31,2748,4771,2061,323,0,8,585,1,16,0,24:30
+  310.524 [FS] gravado,10,290,62283
+  320.463 [CSV] 320024,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,32,2749,4747,2059,326,0,8,581,1,16,0,24:31
+  320.519 [FS] gravado,10,291,62069
+  330.449 [CSV] 330010,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,33,2748,4723,2060,320,0,8,583,1,16,0,24:32
+  330.513 [FS] gravado,10,292,68670
+  340.443 [CSV] 340004,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,34,2754,4712,2056,323,0,8,581,1,16,0,24:33
+  340.503 [FS] gravado,10,293,65712
+  350.428 [CSV] 349989,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,35,2758,4707,2062,323,0,8,582,1,16,0,24:34
+  350.485 [FS] gravado,10,294,62820
+  360.416 [CSV] 359977,88:57:21:70:a6:ec,horta1,-52,-96,42,nenhuma,novo,0,24,36,2757,4702,2057,323,0,8,582,1,16,0,24:35
+  360.472 [FS] gravado,10,295,62272
+  360.480 [RESUMO] 360044,88:57:21:70:a6:ec,horta1,38,0,37,0,0,1,2,100.00,-53.1,-55,-48,1
+  370.408 [CSV] 369971,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,24,37,2757,4690,2057,326,0,8,581,1,16,0,24:36
+  370.471 [FS] gravado,10,296,67475
+  380.406 [CSV] 379968,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,38,2754,4673,2059,322,0,8,581,1,16,0,24:37
+  380.473 [FS] gravado,10,297,72844
+  390.397 [CSV] 389959,88:57:21:70:a6:ec,horta1,-54,-96,42,nenhuma,novo,0,24,39,2755,4682,2058,322,0,8,583,1,16,0,24:38
+  390.457 [FS] gravado,10,298,65037

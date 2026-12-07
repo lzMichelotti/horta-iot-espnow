@@ -1,0 +1,104 @@
+    0.018 ets Jul 29 2019 12:21:46
+    0.018 
+    0.018 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.018 configsip: 0, SPIWP:0xee
+    0.029 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.029 mode:DIO, clock div:2
+    0.029 load:0x3fff0030,len:4640
+    0.033 load:0x40078000,len:15632
+    0.033 load:0x40080400,len:3164
+    0.033 entry 0x4008059c
+    0.674 
+    0.674 [BOOT] coord_rx lr_sta=0 ble_scan=1 mula=0 alcance=0 heap=204584
+    0.964 [WIFI] canal 1, MAC AP 88:57:21:70:93:71, MAC STA 00:00:00:00:00:00, ESP-NOW v2
+    1.128 [BLE] controlador: 1 heap=124904
+    1.128 [PRONTO] heap=124836
+    1.201 [RX] ble_26,0,-65,1,0,750280
+    5.437 [RX] ble_26,1,-47,1,0,4986248
+   10.465 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=2 clientes=0 heap=124916 heap_min=124620 relatorios_ble=10
+   10.465 [RX] ble_26,2,-48,1,0,10014252
+   15.469 [RX] ble_26,3,-49,1,0,15018248
+   20.457 [RX] ble_26,4,-49,1,0,19998248
+   20.462 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=5 clientes=0 heap=124904 heap_min=124612 relatorios_ble=18
+   25.483 [RX] ble_26,5,-48,1,0,25032248
+   30.462 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=6 clientes=0 heap=124904 heap_min=124612 relatorios_ble=26
+   30.468 [RX] ble_26,6,-50,1,0,30018248
+   35.498 [RX] ble_26,7,-50,1,0,35048248
+   40.461 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=8 clientes=0 heap=124904 heap_min=124612 relatorios_ble=34
+   40.486 [RX] ble_26,8,-49,1,0,40036248
+   45.504 [RX] ble_26,9,-56,1,0,45054248
+   50.461 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=10 clientes=0 heap=124904 heap_min=124612 relatorios_ble=43
+   50.508 [RX] ble_26,10,-49,1,0,50058248
+   55.530 [RX] ble_26,11,-49,1,0,55080252
+   60.461 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=12 clientes=0 heap=124904 heap_min=124440 relatorios_ble=51
+   60.528 [RX] ble_26,12,-50,1,0,60078248
+   65.550 [RX] ble_26,13,-48,1,0,65100248
+   70.461 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=14 clientes=0 heap=124904 heap_min=124440 relatorios_ble=59
+   70.582 [RX] ble_26,14,-50,1,0,70132248
+   75.563 [RX] ble_26,15,-51,1,0,75114248
+   80.461 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=16 clientes=0 heap=124904 heap_min=124440 relatorios_ble=64
+   80.565 [RX] ble_26,16,-54,1,0,80116248
+   85.547 [RX] ble_26,17,-49,1,0,85098248
+   90.460 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=18 clientes=0 heap=124904 heap_min=124440 relatorios_ble=72
+   90.587 [RX] ble_26,18,-54,1,0,90138248
+   95.617 [RX] ble_26,19,-49,1,0,95168248
+  100.460 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=20 clientes=0 heap=124904 heap_min=124440 relatorios_ble=78
+  100.579 [RX] ble_26,20,-49,1,0,100130248
+  105.587 [RX] ble_26,21,-54,1,0,105138248
+  110.460 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=22 clientes=0 heap=124904 heap_min=124440 relatorios_ble=86
+  110.615 [RX] ble_26,22,-51,1,0,110166248
+  115.607 [RX] ble_26,23,-48,1,0,115158248
+  120.460 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=24 clientes=0 heap=124904 heap_min=124440 relatorios_ble=93
+  120.624 [RX] ble_26,24,-49,1,0,120176253
+  125.626 [RX] ble_26,25,-50,1,0,125178248
+  130.459 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=26 clientes=0 heap=124904 heap_min=124440 relatorios_ble=100
+  130.648 [RX] ble_26,26,-49,1,0,130200248
+  135.646 [RX] ble_26,27,-47,1,0,135198248
+  140.459 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=28 clientes=0 heap=124904 heap_min=124440 relatorios_ble=109
+  140.666 [RX] ble_26,28,-51,1,0,140218248
+  145.650 [RX] ble_26,29,-51,1,0,145202248
+  150.460 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=30 clientes=0 heap=124904 heap_min=124440 relatorios_ble=118
+  150.666 [RX] ble_26,30,-50,1,0,150218248
+  155.684 [RX] ble_26,31,-48,1,0,155236253
+  160.459 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=32 clientes=0 heap=124904 heap_min=124440 relatorios_ble=126
+  160.696 [RX] ble_26,32,-55,1,0,160248248
+  165.703 [RX] ble_26,33,-49,1,0,165256248
+  170.459 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=34 clientes=0 heap=124904 heap_min=124440 relatorios_ble=135
+  170.737 [RX] ble_26,34,-48,1,0,170290248
+  175.689 [RX] ble_26,35,-51,1,0,175242248
+  180.459 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=36 clientes=0 heap=124904 heap_min=124440 relatorios_ble=142
+  180.705 [RX] ble_26,36,-53,1,0,180258248
+  185.725 [RX] ble_26,37,-48,1,0,185278251
+  190.458 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=38 clientes=0 heap=124904 heap_min=124440 relatorios_ble=151
+  190.717 [RX] ble_26,38,-55,1,0,190270248
+  195.761 [RX] ble_26,39,-51,1,0,195314248
+  200.458 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=40 clientes=0 heap=124904 heap_min=124440 relatorios_ble=158
+  200.739 [RX] ble_26,40,-48,1,0,200292248
+  205.765 [RX] ble_26,41,-51,1,0,205318248
+  210.458 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=42 clientes=0 heap=124904 heap_min=124440 relatorios_ble=165
+  210.762 [RX] ble_26,42,-48,1,0,210316248
+  215.774 [RX] ble_26,43,-55,1,0,215328248
+  220.457 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=44 clientes=0 heap=124904 heap_min=124440 relatorios_ble=172
+  220.780 [RX] ble_26,44,-49,1,0,220334248
+  225.764 [RX] ble_26,45,-54,1,0,225318248
+  230.457 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=46 clientes=0 heap=124904 heap_min=124440 relatorios_ble=180
+  230.794 [RX] ble_26,46,-49,1,0,230348248
+  235.784 [RX] ble_26,47,-48,1,0,235338248
+  240.457 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=48 clientes=0 heap=124904 heap_min=124440 relatorios_ble=187
+  240.822 [RX] ble_26,48,-82,1,0,240376248
+  245.846 [RX] ble_26,49,-48,1,0,245400248
+  250.457 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=50 clientes=0 heap=124904 heap_min=124440 relatorios_ble=194
+  250.812 [RX] ble_26,50,-49,1,0,250366248
+  255.803 [RX] ble_26,51,-55,1,0,255358249
+  260.457 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=52 clientes=0 heap=124904 heap_min=124440 relatorios_ble=202
+  260.835 [RX] ble_26,52,-55,1,0,260390251
+  265.827 [RX] ble_26,53,-49,1,0,265382248
+  270.456 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=54 clientes=0 heap=124904 heap_min=124440 relatorios_ble=210
+  270.859 [RX] ble_26,54,-48,1,0,270414248
+  275.839 [RX] ble_26,55,-52,1,0,275394248
+  280.456 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=56 clientes=0 heap=124904 heap_min=124440 relatorios_ble=218
+  280.841 [RX] ble_26,56,-50,1,0,280396248
+  285.883 [RX] ble_26,57,-51,1,0,285438248
+  290.456 [EST] validas=0 invalidas=0 quadros=0 descartados=0 conf=0 espnow=0 lr=0 udp=0 http=0 ble=0 ble26=58 clientes=0 heap=124904 heap_min=124440 relatorios_ble=226
+  290.862 [RX] ble_26,58,-52,1,0,290418248
+  295.890 [RX] ble_26,59,-55,1,0,295446248

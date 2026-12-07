@@ -1,0 +1,720 @@
+    0.018 ets Jul 29 2019 12:21:46
+    0.018 
+    0.018 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    0.018 configsip: 0, SPIWP:0xee
+    0.029 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.029 mode:DIO, clock div:1
+    0.029 load:0x3fff0030,len:4876
+    0.029 ho 0 tail 12 room 4
+    0.035 load:0x40078000,len:16532
+    0.035 load:0x40080400,len:3500
+    0.035 entry 0x400805b4
+    0.464 [CICLO] espnow,0,0,91832,-1,-1,41919,-1,974,162597,0,0
+    5.244 ets Jul 29 2019 12:21:46
+    5.244 
+    5.244 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    5.244 configsip: 0, SPIWP:0xee
+    5.255 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    5.255 mode:DIO, clock div:1
+    5.255 load:0x3fff0030,len:4876
+    5.255 ho 0 tail 12 room 4
+    5.261 load:0x40078000,len:16532
+    5.261 load:0x40080400,len:3500
+    5.261 entry 0x400805b4
+    5.393 [CICLO] espnow,1,0,27538,-1,-1,23549,-1,958,109248,0,0
+   10.250 ets Jul 29 2019 12:21:46
+   10.250 
+   10.250 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   10.250 configsip: 0, SPIWP:0xee
+   10.261 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   10.261 mode:DIO, clock div:1
+   10.261 load:0x3fff0030,len:4876
+   10.261 ho 0 tail 12 room 4
+   10.267 load:0x40078000,len:16532
+   10.267 load:0x40080400,len:3500
+   10.267 entry 0x400805b4
+   10.407 [CICLO] espnow,2,0,28475,-1,-1,30304,-1,958,117250,0,0
+   15.255 ets Jul 29 2019 12:21:46
+   15.256 
+   15.256 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   15.256 configsip: 0, SPIWP:0xee
+   15.266 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   15.267 mode:DIO, clock div:1
+   15.267 load:0x3fff0030,len:4876
+   15.267 ho 0 tail 12 room 4
+   15.273 load:0x40078000,len:16532
+   15.273 load:0x40080400,len:3500
+   15.273 entry 0x400805b4
+   15.387 [CICLO] espnow,3,0,28475,-1,-1,4073,-1,959,91248,0,0
+   20.264 ets Jul 29 2019 12:21:46
+   20.264 
+   20.264 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   20.264 configsip: 0, SPIWP:0xee
+   20.275 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   20.275 mode:DIO, clock div:1
+   20.275 load:0x3fff0030,len:4876
+   20.275 ho 0 tail 12 room 4
+   20.281 load:0x40078000,len:16532
+   20.281 load:0x40080400,len:3500
+   20.281 entry 0x400805b4
+   20.427 [CICLO] espnow,4,0,28486,-1,-1,36361,-1,958,123250,0,0
+   25.270 ets Jul 29 2019 12:21:46
+   25.270 
+   25.270 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   25.271 configsip: 0, SPIWP:0xee
+   25.281 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   25.282 mode:DIO, clock div:1
+   25.282 load:0x3fff0030,len:4876
+   25.282 ho 0 tail 12 room 4
+   25.287 load:0x40078000,len:16532
+   25.287 load:0x40080400,len:3500
+   25.288 entry 0x400805b4
+   25.405 [CICLO] espnow,5,0,28479,-1,-1,8709,-1,958,95258,0,0
+   30.278 ets Jul 29 2019 12:21:46
+   30.278 
+   30.278 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   30.279 configsip: 0, SPIWP:0xee
+   30.289 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   30.289 mode:DIO, clock div:1
+   30.289 load:0x3fff0030,len:4876
+   30.290 ho 0 tail 12 room 4
+   30.295 load:0x40078000,len:16532
+   30.295 load:0x40080400,len:3500
+   30.296 entry 0x400805b4
+   30.412 [CICLO] espnow,6,0,28475,-1,-1,36350,-1,953,93650,0,0
+   35.279 ets Jul 29 2019 12:21:46
+   35.279 
+   35.283 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   35.283 configsip: 0, SPIWP:0xee
+   35.290 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   35.291 mode:DIO, clock div:1
+   35.291 load:0x3fff0030,len:4876
+   35.291 ho 0 tail 12 room 4
+   35.296 load:0x40078000,len:16532
+   35.296 load:0x40080400,len:3500
+   35.297 entry 0x400805b4
+   35.426 [CICLO] espnow,7,0,28492,-1,-1,19660,-1,958,106249,0,0
+   40.287 ets Jul 29 2019 12:21:46
+   40.287 
+   40.290 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   40.290 configsip: 0, SPIWP:0xee
+   40.298 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   40.299 mode:DIO, clock div:1
+   40.299 load:0x3fff0030,len:4876
+   40.299 ho 0 tail 12 room 4
+   40.305 load:0x40078000,len:16532
+   40.305 load:0x40080400,len:3500
+   40.305 entry 0x400805b4
+   40.420 [CICLO] espnow,8,0,28475,-1,-1,35374,-1,961,92681,0,0
+   45.291 ets Jul 29 2019 12:21:46
+   45.291 
+   45.292 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   45.292 configsip: 0, SPIWP:0xee
+   45.303 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   45.303 mode:DIO, clock div:1
+   45.303 load:0x3fff0030,len:4876
+   45.303 ho 0 tail 12 room 4
+   45.308 load:0x40078000,len:16532
+   45.308 load:0x40080400,len:3500
+   45.309 entry 0x400805b4
+   45.405 [CICLO] espnow,9,1,28504,-1,-1,12353,15836,958,73145,0,0
+   50.300 ets Jul 29 2019 12:21:46
+   50.300 
+   50.300 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   50.300 configsip: 0, SPIWP:0xee
+   50.311 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   50.311 mode:DIO, clock div:1
+   50.311 load:0x3fff0030,len:4876
+   50.311 ho 0 tail 12 room 4
+   50.317 load:0x40078000,len:16532
+   50.317 load:0x40080400,len:3500
+   50.317 entry 0x400805b4
+   50.422 [CICLO] espnow,10,1,28468,-1,-1,21196,24709,963,82017,0,0
+   55.309 ets Jul 29 2019 12:21:46
+   55.309 
+   55.309 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   55.309 configsip: 0, SPIWP:0xee
+   55.320 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   55.320 mode:DIO, clock div:1
+   55.320 load:0x3fff0030,len:4876
+   55.320 ho 0 tail 12 room 4
+   55.326 load:0x40078000,len:16532
+   55.326 load:0x40080400,len:3500
+   55.326 entry 0x400805b4
+   55.449 [CICLO] espnow,11,0,28489,-1,-1,42605,-1,954,99926,0,0
+   60.312 ets Jul 29 2019 12:21:46
+   60.312 
+   60.312 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   60.312 configsip: 0, SPIWP:0xee
+   60.323 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   60.323 mode:DIO, clock div:1
+   60.323 load:0x3fff0030,len:4876
+   60.323 ho 0 tail 12 room 4
+   60.329 load:0x40078000,len:16532
+   60.329 load:0x40080400,len:3500
+   60.329 entry 0x400805b4
+   60.446 [CICLO] espnow,12,0,28472,-1,-1,7080,-1,958,94259,0,0
+   65.321 ets Jul 29 2019 12:21:46
+   65.321 
+   65.322 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   65.322 configsip: 0, SPIWP:0xee
+   65.332 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   65.332 mode:DIO, clock div:1
+   65.332 load:0x3fff0030,len:4876
+   65.332 ho 0 tail 12 room 4
+   65.338 load:0x40078000,len:16532
+   65.338 load:0x40080400,len:3500
+   65.338 entry 0x400805b4
+   65.454 [CICLO] espnow,13,0,28490,-1,-1,35886,-1,966,93212,0,0
+   70.324 ets Jul 29 2019 12:21:46
+   70.324 
+   70.324 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   70.324 configsip: 0, SPIWP:0xee
+   70.335 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   70.335 mode:DIO, clock div:1
+   70.335 load:0x3fff0030,len:4876
+   70.335 ho 0 tail 12 room 4
+   70.341 load:0x40078000,len:16532
+   70.341 load:0x40080400,len:3500
+   70.341 entry 0x400805b4
+   70.466 [CICLO] espnow,14,0,28474,-1,-1,13978,-1,958,101249,0,0
+   75.334 ets Jul 29 2019 12:21:46
+   75.334 
+   75.335 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   75.335 configsip: 0, SPIWP:0xee
+   75.345 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   75.346 mode:DIO, clock div:1
+   75.346 load:0x3fff0030,len:4876
+   75.346 ho 0 tail 12 room 4
+   75.352 load:0x40078000,len:16532
+   75.352 load:0x40080400,len:3500
+   75.352 entry 0x400805b4
+   75.438 [CICLO] espnow,15,1,28468,-1,-1,1984,6065,962,63369,0,0
+   80.345 ets Jul 29 2019 12:21:46
+   80.346 
+   80.346 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   80.346 configsip: 0, SPIWP:0xee
+   80.357 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   80.357 mode:DIO, clock div:1
+   80.357 load:0x3fff0030,len:4876
+   80.357 ho 0 tail 12 room 4
+   80.363 load:0x40078000,len:16532
+   80.363 load:0x40080400,len:3500
+   80.363 entry 0x400805b4
+   80.485 [CICLO] espnow,16,0,28476,-1,-1,12736,-1,958,99258,0,0
+   85.355 ets Jul 29 2019 12:21:46
+   85.355 
+   85.356 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   85.356 configsip: 0, SPIWP:0xee
+   85.367 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   85.367 mode:DIO, clock div:1
+   85.367 load:0x3fff0030,len:4876
+   85.367 ho 0 tail 12 room 4
+   85.372 load:0x40078000,len:16532
+   85.373 load:0x40080400,len:3500
+   85.373 entry 0x400805b4
+   85.514 [CICLO] espnow,17,1,28490,-1,-1,42551,61329,967,118659,0,0
+   90.357 ets Jul 29 2019 12:21:46
+   90.357 
+   90.358 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   90.358 configsip: 0, SPIWP:0xee
+   90.368 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   90.369 mode:DIO, clock div:1
+   90.369 load:0x3fff0030,len:4876
+   90.369 ho 0 tail 12 room 4
+   90.375 load:0x40078000,len:16532
+   90.375 load:0x40080400,len:3500
+   90.375 entry 0x400805b4
+   90.475 [CICLO] espnow,18,1,28479,-1,-1,3386,20124,967,77438,0,0
+   95.370 ets Jul 29 2019 12:21:46
+   95.370 
+   95.370 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   95.371 configsip: 0, SPIWP:0xee
+   95.381 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   95.381 mode:DIO, clock div:1
+   95.382 load:0x3fff0030,len:4876
+   95.382 ho 0 tail 12 room 4
+   95.387 load:0x40078000,len:16532
+   95.388 load:0x40080400,len:3500
+   95.388 entry 0x400805b4
+   95.506 [CICLO] espnow,19,0,27571,-1,-1,8896,-1,958,95256,0,0
+  100.376 ets Jul 29 2019 12:21:46
+  100.377 
+  100.377 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  100.377 configsip: 0, SPIWP:0xee
+  100.388 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  100.388 mode:DIO, clock div:1
+  100.388 load:0x3fff0030,len:4876
+  100.388 ho 0 tail 12 room 4
+  100.394 load:0x40078000,len:16532
+  100.394 load:0x40080400,len:3500
+  100.394 entry 0x400805b4
+  100.523 [CICLO] espnow,20,0,28472,-1,-1,19165,-1,958,106256,0,0
+  105.383 ets Jul 29 2019 12:21:46
+  105.383 
+  105.384 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  105.384 configsip: 0, SPIWP:0xee
+  105.394 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  105.395 mode:DIO, clock div:1
+  105.395 load:0x3fff0030,len:4876
+  105.395 ho 0 tail 12 room 4
+  105.401 load:0x40078000,len:16532
+  105.401 load:0x40080400,len:3500
+  105.401 entry 0x400805b4
+  105.532 [CICLO] espnow,21,1,28479,-1,-1,27127,50547,968,107869,0,0
+  110.392 ets Jul 29 2019 12:21:46
+  110.392 
+  110.393 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  110.393 configsip: 0, SPIWP:0xee
+  110.403 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  110.404 mode:DIO, clock div:1
+  110.404 load:0x3fff0030,len:4876
+  110.404 ho 0 tail 12 room 4
+  110.409 load:0x40078000,len:16532
+  110.410 load:0x40080400,len:3500
+  110.410 entry 0x400805b4
+  110.536 [CICLO] espnow,22,1,28475,-1,-1,38578,46213,971,103532,0,0
+  115.397 ets Jul 29 2019 12:21:46
+  115.397 
+  115.398 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  115.398 configsip: 0, SPIWP:0xee
+  115.408 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  115.408 mode:DIO, clock div:1
+  115.408 load:0x3fff0030,len:4876
+  115.409 ho 0 tail 12 room 4
+  115.414 load:0x40078000,len:16532
+  115.415 load:0x40080400,len:3500
+  115.415 entry 0x400805b4
+  115.533 [CICLO] espnow,23,0,28475,-1,-1,38103,-1,953,95399,0,0
+  120.400 ets Jul 29 2019 12:21:46
+  120.400 
+  120.400 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  120.400 configsip: 0, SPIWP:0xee
+  120.411 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  120.411 mode:DIO, clock div:1
+  120.411 load:0x3fff0030,len:4876
+  120.412 ho 0 tail 12 room 4
+  120.417 load:0x40078000,len:16532
+  120.417 load:0x40080400,len:3500
+  120.418 entry 0x400805b4
+  120.547 [CICLO] espnow,24,1,28475,-1,-1,36963,49528,967,106851,0,0
+  125.405 ets Jul 29 2019 12:21:46
+  125.405 
+  125.405 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  125.405 configsip: 0, SPIWP:0xee
+  125.416 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  125.416 mode:DIO, clock div:1
+  125.416 load:0x3fff0030,len:4876
+  125.416 ho 0 tail 12 room 4
+  125.422 load:0x40078000,len:16532
+  125.422 load:0x40080400,len:3500
+  125.422 entry 0x400805b4
+  125.544 [CICLO] espnow,25,0,28490,-1,-1,12155,-1,958,99254,0,0
+  130.414 ets Jul 29 2019 12:21:46
+  130.414 
+  130.415 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  130.415 configsip: 0, SPIWP:0xee
+  130.426 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  130.426 mode:DIO, clock div:1
+  130.426 load:0x3fff0030,len:4876
+  130.426 ho 0 tail 12 room 4
+  130.432 load:0x40078000,len:16532
+  130.432 load:0x40080400,len:3500
+  130.432 entry 0x400805b4
+  130.549 [CICLO] espnow,26,0,27442,-1,-1,38802,-1,957,95032,0,0
+  135.421 ets Jul 29 2019 12:21:46
+  135.421 
+  135.421 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  135.421 configsip: 0, SPIWP:0xee
+  135.432 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  135.432 mode:DIO, clock div:1
+  135.433 load:0x3fff0030,len:4876
+  135.433 ho 0 tail 12 room 4
+  135.438 load:0x40078000,len:16532
+  135.438 load:0x40080400,len:3500
+  135.439 entry 0x400805b4
+  135.558 [CICLO] espnow,27,1,28488,-1,-1,16363,39582,966,96905,0,0
+  140.427 ets Jul 29 2019 12:21:46
+  140.427 
+  140.428 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  140.428 configsip: 0, SPIWP:0xee
+  140.439 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  140.439 mode:DIO, clock div:1
+  140.439 load:0x3fff0030,len:4876
+  140.439 ho 0 tail 12 room 4
+  140.445 load:0x40078000,len:16532
+  140.445 load:0x40080400,len:3500
+  140.445 entry 0x400805b4
+  140.561 [CICLO] espnow,28,0,28474,-1,-1,5805,-1,996,93286,0,0
+  145.436 ets Jul 29 2019 12:21:46
+  145.436 
+  145.437 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  145.437 configsip: 0, SPIWP:0xee
+  145.447 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  145.447 mode:DIO, clock div:1
+  145.451 load:0x3fff0030,len:4876
+  145.451 ho 0 tail 12 room 4
+  145.453 load:0x40078000,len:16532
+  145.453 load:0x40080400,len:3500
+  145.453 entry 0x400805b4
+  145.554 [CICLO] espnow,29,1,28478,-1,-1,14489,20324,965,77630,0,0
+  150.444 ets Jul 29 2019 12:21:46
+  150.444 
+  150.444 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  150.444 configsip: 0, SPIWP:0xee
+  150.455 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  150.456 mode:DIO, clock div:1
+  150.459 load:0x3fff0030,len:4876
+  150.459 ho 0 tail 12 room 4
+  150.461 load:0x40078000,len:16532
+  150.461 load:0x40080400,len:3500
+  150.461 entry 0x400805b4
+  150.571 [CICLO] espnow,30,1,28480,-1,-1,24599,29335,966,86648,0,0
+  155.451 ets Jul 29 2019 12:21:46
+  155.451 
+  155.452 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  155.452 configsip: 0, SPIWP:0xee
+  155.463 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  155.463 mode:DIO, clock div:1
+  155.463 load:0x3fff0030,len:4876
+  155.463 ho 0 tail 12 room 4
+  155.469 load:0x40078000,len:16532
+  155.469 load:0x40080400,len:3500
+  155.469 entry 0x400805b4
+  155.613 [CICLO] espnow,31,0,28474,-1,-1,34363,-1,958,121257,0,0
+  160.458 ets Jul 29 2019 12:21:46
+  160.458 
+  160.459 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  160.459 configsip: 0, SPIWP:0xee
+  160.470 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  160.470 mode:DIO, clock div:1
+  160.473 load:0x3fff0030,len:4876
+  160.474 ho 0 tail 12 room 4
+  160.476 load:0x40078000,len:16532
+  160.476 load:0x40080400,len:3500
+  160.476 entry 0x400805b4
+  160.599 [CICLO] espnow,32,0,28477,-1,-1,42907,-1,965,100227,0,0
+  165.465 ets Jul 29 2019 12:21:46
+  165.465 
+  165.465 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  165.465 configsip: 0, SPIWP:0xee
+  165.476 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  165.476 mode:DIO, clock div:1
+  165.477 load:0x3fff0030,len:4876
+  165.477 ho 0 tail 12 room 4
+  165.482 load:0x40078000,len:16532
+  165.482 load:0x40080400,len:3500
+  165.482 entry 0x400805b4
+  165.597 [CICLO] espnow,33,0,28475,-1,-1,34373,-1,961,91681,0,0
+  170.466 ets Jul 29 2019 12:21:46
+  170.466 
+  170.466 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  170.466 configsip: 0, SPIWP:0xee
+  170.477 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  170.477 mode:DIO, clock div:1
+  170.477 load:0x3fff0030,len:4876
+  170.478 ho 0 tail 12 room 4
+  170.483 load:0x40078000,len:16532
+  170.483 load:0x40080400,len:3500
+  170.484 entry 0x400805b4
+  170.599 [CICLO] espnow,34,0,28474,-1,-1,35858,-1,958,93167,0,0
+  175.469 ets Jul 29 2019 12:21:46
+  175.469 
+  175.470 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  175.470 configsip: 0, SPIWP:0xee
+  175.481 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  175.481 mode:DIO, clock div:1
+  175.481 load:0x3fff0030,len:4876
+  175.481 ho 0 tail 12 room 4
+  175.487 load:0x40078000,len:16532
+  175.487 load:0x40080400,len:3500
+  175.487 entry 0x400805b4
+  175.605 [CICLO] espnow,35,0,28475,-1,-1,37745,-1,954,95053,0,0
+  180.473 ets Jul 29 2019 12:21:46
+  180.473 
+  180.473 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  180.473 configsip: 0, SPIWP:0xee
+  180.484 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  180.484 mode:DIO, clock div:1
+  180.484 load:0x3fff0030,len:4876
+  180.484 ho 0 tail 12 room 4
+  180.490 load:0x40078000,len:16532
+  180.490 load:0x40080400,len:3500
+  180.491 entry 0x400805b4
+  180.600 [CICLO] espnow,36,1,28479,-1,-1,22659,28743,967,86054,0,0
+  185.482 ets Jul 29 2019 12:21:46
+  185.482 
+  185.483 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  185.483 configsip: 0, SPIWP:0xee
+  185.493 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  185.493 mode:DIO, clock div:1
+  185.493 load:0x3fff0030,len:4876
+  185.494 ho 0 tail 12 room 4
+  185.499 load:0x40078000,len:16532
+  185.500 load:0x40080400,len:3500
+  185.500 entry 0x400805b4
+  185.604 [CICLO] espnow,37,1,28468,-1,-1,5840,23942,970,81281,0,0
+  190.491 ets Jul 29 2019 12:21:46
+  190.491 
+  190.495 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  190.496 configsip: 0, SPIWP:0xee
+  190.502 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  190.502 mode:DIO, clock div:1
+  190.502 load:0x3fff0030,len:4876
+  190.502 ho 0 tail 12 room 4
+  190.508 load:0x40078000,len:16532
+  190.508 load:0x40080400,len:3500
+  190.508 entry 0x400805b4
+  190.608 [CICLO] espnow,38,1,28473,-1,-1,15014,19445,970,76759,0,0
+  195.497 ets Jul 29 2019 12:21:46
+  195.497 
+  195.501 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  195.501 configsip: 0, SPIWP:0xee
+  195.508 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  195.508 mode:DIO, clock div:1
+  195.508 load:0x3fff0030,len:4876
+  195.508 ho 0 tail 12 room 4
+  195.514 load:0x40078000,len:16532
+  195.514 load:0x40080400,len:3500
+  195.514 entry 0x400805b4
+  195.650 [CICLO] espnow,39,0,28466,-1,-1,26427,-1,958,113250,0,0
+  200.504 ets Jul 29 2019 12:21:46
+  200.504 
+  200.508 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  200.508 configsip: 0, SPIWP:0xee
+  200.515 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  200.515 mode:DIO, clock div:1
+  200.515 load:0x3fff0030,len:4876
+  200.515 ho 0 tail 12 room 4
+  200.521 load:0x40078000,len:16532
+  200.521 load:0x40080400,len:3500
+  200.521 entry 0x400805b4
+  200.638 [CICLO] espnow,40,1,28474,-1,-1,31231,36951,968,94273,0,0
+  205.512 ets Jul 29 2019 12:21:46
+  205.512 
+  205.516 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  205.517 configsip: 0, SPIWP:0xee
+  205.523 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  205.523 mode:DIO, clock div:1
+  205.524 load:0x3fff0030,len:4876
+  205.524 ho 0 tail 12 room 4
+  205.529 load:0x40078000,len:16532
+  205.530 load:0x40080400,len:3500
+  205.530 entry 0x400805b4
+  205.622 [CICLO] espnow,41,1,28475,-1,-1,3000,11763,965,69080,0,0
+  210.524 ets Jul 29 2019 12:21:46
+  210.524 
+  210.528 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  210.528 configsip: 0, SPIWP:0xee
+  210.535 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  210.535 mode:DIO, clock div:1
+  210.535 load:0x3fff0030,len:4876
+  210.536 ho 0 tail 12 room 4
+  210.541 load:0x40078000,len:16532
+  210.541 load:0x40080400,len:3500
+  210.542 entry 0x400805b4
+  210.658 [CICLO] espnow,42,0,28476,-1,-1,36008,-1,956,93316,0,0
+  215.524 ets Jul 29 2019 12:21:46
+  215.524 
+  215.525 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  215.525 configsip: 0, SPIWP:0xee
+  215.535 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  215.536 mode:DIO, clock div:1
+  215.536 load:0x3fff0030,len:4876
+  215.536 ho 0 tail 12 room 4
+  215.542 load:0x40078000,len:16532
+  215.542 load:0x40080400,len:3500
+  215.542 entry 0x400805b4
+  215.662 [CICLO] espnow,43,0,28488,-1,-1,10260,-1,959,97259,0,0
+  220.530 ets Jul 29 2019 12:21:46
+  220.530 
+  220.531 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  220.531 configsip: 0, SPIWP:0xee
+  220.542 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  220.542 mode:DIO, clock div:1
+  220.542 load:0x3fff0030,len:4876
+  220.542 ho 0 tail 12 room 4
+  220.548 load:0x40078000,len:16532
+  220.548 load:0x40080400,len:3500
+  220.548 entry 0x400805b4
+  220.665 [CICLO] espnow,44,0,27539,-1,-1,38334,-1,950,94638,0,0
+  225.533 ets Jul 29 2019 12:21:46
+  225.533 
+  225.537 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  225.537 configsip: 0, SPIWP:0xee
+  225.544 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  225.544 mode:DIO, clock div:1
+  225.544 load:0x3fff0030,len:4876
+  225.544 ho 0 tail 12 room 4
+  225.550 load:0x40078000,len:16532
+  225.550 load:0x40080400,len:3500
+  225.550 entry 0x400805b4
+  225.682 [CICLO] espnow,45,0,28475,-1,-1,22126,-1,958,109256,0,0
+  230.540 ets Jul 29 2019 12:21:46
+  230.540 
+  230.541 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  230.541 configsip: 0, SPIWP:0xee
+  230.552 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  230.552 mode:DIO, clock div:1
+  230.552 load:0x3fff0030,len:4876
+  230.552 ho 0 tail 12 room 4
+  230.557 load:0x40078000,len:16532
+  230.558 load:0x40080400,len:3500
+  230.558 entry 0x400805b4
+  230.671 [CICLO] espnow,46,0,28490,-1,-1,2785,-1,947,90239,0,0
+  235.551 ets Jul 29 2019 12:21:46
+  235.551 
+  235.555 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  235.555 configsip: 0, SPIWP:0xee
+  235.562 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  235.562 mode:DIO, clock div:1
+  235.562 load:0x3fff0030,len:4876
+  235.562 ho 0 tail 12 room 4
+  235.568 load:0x40078000,len:16532
+  235.568 load:0x40080400,len:3500
+  235.569 entry 0x400805b4
+  235.672 [CICLO] espnow,47,1,28484,-1,-1,10116,23386,974,80725,0,0
+  240.561 ets Jul 29 2019 12:21:46
+  240.561 
+  240.565 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  240.565 configsip: 0, SPIWP:0xee
+  240.572 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  240.572 mode:DIO, clock div:1
+  240.573 load:0x3fff0030,len:4876
+  240.573 ho 0 tail 12 room 4
+  240.578 load:0x40078000,len:16532
+  240.578 load:0x40080400,len:3500
+  240.578 entry 0x400805b4
+  240.705 [CICLO] espnow,48,0,28476,-1,-1,17429,-1,958,104261,0,0
+  245.569 ets Jul 29 2019 12:21:46
+  245.569 
+  245.583 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  245.583 configsip: 0, SPIWP:0xee
+  245.584 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  245.584 mode:DIO, clock div:1
+  245.584 load:0x3fff0030,len:4876
+  245.584 ho 0 tail 12 room 4
+  245.586 load:0x40078000,len:16532
+  245.586 load:0x40080400,len:3500
+  245.586 entry 0x400805b4
+  245.720 [CICLO] espnow,49,0,28473,-1,-1,24296,-1,958,111254,0,0
+  250.577 ets Jul 29 2019 12:21:46
+  250.577 
+  250.578 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  250.578 configsip: 0, SPIWP:0xee
+  250.589 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  250.589 mode:DIO, clock div:1
+  250.589 load:0x3fff0030,len:4876
+  250.589 ho 0 tail 12 room 4
+  250.595 load:0x40078000,len:16532
+  250.595 load:0x40080400,len:3500
+  250.595 entry 0x400805b4
+  250.712 [CICLO] espnow,50,1,28479,-1,-1,33358,36904,972,94230,0,0
+  255.583 ets Jul 29 2019 12:21:46
+  255.583 
+  255.583 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  255.583 configsip: 0, SPIWP:0xee
+  255.594 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  255.594 mode:DIO, clock div:1
+  255.594 load:0x3fff0030,len:4876
+  255.594 ho 0 tail 12 room 4
+  255.600 load:0x40078000,len:16532
+  255.600 load:0x40080400,len:3500
+  255.600 entry 0x400805b4
+  255.719 [CICLO] espnow,51,0,28454,-1,-1,38985,-1,947,96279,0,0
+  260.585 ets Jul 29 2019 12:21:46
+  260.585 
+  260.585 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  260.585 configsip: 0, SPIWP:0xee
+  260.596 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  260.596 mode:DIO, clock div:1
+  260.596 load:0x3fff0030,len:4876
+  260.596 ho 0 tail 12 room 4
+  260.602 load:0x40078000,len:16532
+  260.602 load:0x40080400,len:3500
+  260.602 entry 0x400805b4
+  260.725 [CICLO] espnow,52,0,28475,-1,-1,42748,-1,951,100052,0,0
+  265.589 ets Jul 29 2019 12:21:46
+  265.589 
+  265.589 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  265.589 configsip: 0, SPIWP:0xee
+  265.600 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  265.600 mode:DIO, clock div:1
+  265.601 load:0x3fff0030,len:4876
+  265.601 ho 0 tail 12 room 4
+  265.606 load:0x40078000,len:16532
+  265.606 load:0x40080400,len:3500
+  265.606 entry 0x400805b4
+  265.723 [CICLO] espnow,53,0,27539,-1,-1,38218,-1,949,94512,0,0
+  270.591 ets Jul 29 2019 12:21:46
+  270.591 
+  270.591 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  270.591 configsip: 0, SPIWP:0xee
+  270.602 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  270.602 mode:DIO, clock div:1
+  270.602 load:0x3fff0030,len:4876
+  270.603 ho 0 tail 12 room 4
+  270.608 load:0x40078000,len:16532
+  270.609 load:0x40080400,len:3500
+  270.609 entry 0x400805b4
+  270.696 [CICLO] espnow,54,1,27492,-1,-1,1988,8015,958,64276,0,0
+  275.605 ets Jul 29 2019 12:21:46
+  275.605 
+  275.605 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  275.609 configsip: 0, SPIWP:0xee
+  275.616 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  275.616 mode:DIO, clock div:1
+  275.616 load:0x3fff0030,len:4876
+  275.616 ho 0 tail 12 room 4
+  275.622 load:0x40078000,len:16532
+  275.622 load:0x40080400,len:3500
+  275.622 entry 0x400805b4
+  275.738 [CICLO] espnow,55,0,28494,-1,-1,35615,-1,953,92938,0,0
+  280.609 ets Jul 29 2019 12:21:46
+  280.609 
+  280.609 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  280.609 configsip: 0, SPIWP:0xee
+  280.620 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  280.620 mode:DIO, clock div:1
+  280.620 load:0x3fff0030,len:4876
+  280.621 ho 0 tail 12 room 4
+  280.626 load:0x40078000,len:16532
+  280.626 load:0x40080400,len:3500
+  280.626 entry 0x400805b4
+  280.731 [CICLO] espnow,56,1,28492,-1,-1,6807,24251,969,81571,0,0
+  285.618 ets Jul 29 2019 12:21:46
+  285.618 
+  285.622 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  285.622 configsip: 0, SPIWP:0xee
+  285.629 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  285.630 mode:DIO, clock div:1
+  285.630 load:0x3fff0030,len:4876
+  285.630 ho 0 tail 12 room 4
+  285.635 load:0x40078000,len:16532
+  285.636 load:0x40080400,len:3500
+  285.636 entry 0x400805b4
+  285.761 [CICLO] espnow,57,0,28479,-1,-1,15046,-1,958,102261,0,0
+  290.626 ets Jul 29 2019 12:21:46
+  290.626 
+  290.630 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  290.630 configsip: 0, SPIWP:0xee
+  290.637 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  290.637 mode:DIO, clock div:1
+  290.637 load:0x3fff0030,len:4876
+  290.637 ho 0 tail 12 room 4
+  290.643 load:0x40078000,len:16532
+  290.643 load:0x40080400,len:3500
+  290.643 entry 0x400805b4
+  290.778 [CICLO] espnow,58,0,27537,-1,-1,26174,-1,958,112253,0,0
+  295.634 ets Jul 29 2019 12:21:46
+  295.634 
+  295.634 rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  295.634 configsip: 0, SPIWP:0xee
+  295.645 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  295.645 mode:DIO, clock div:1
+  295.645 load:0x3fff0030,len:4876
+  295.645 ho 0 tail 12 room 4
+  295.651 load:0x40078000,len:16532
+  295.651 load:0x40080400,len:3500
+  295.651 entry 0x400805b4
+  295.791 [CICLO] espnow,59,1,28477,-1,-1,34842,59307,963,116613,0,0
