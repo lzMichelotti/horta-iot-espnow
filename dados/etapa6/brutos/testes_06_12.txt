@@ -1,0 +1,83 @@
+Etapa 6 (DS3231, módulo HW-084) — saídas da serial da COORD (5AC9001351), 06–07/12/2026 (horas em UTC).
+Nó horta1 (5AC9009194) no env bancada (10 s) o tempo todo. Trechos copiados das saídas, sem edição
+além de cortar linhas [CSV]/[FS] repetidas. Logs do teste do fio SDA: sda_solto_*.txt.
+
+=== 1. Primeiro contato (env diag_rtc, só leitura), 06/12 ~23:35 ===
+[RTC] varredura I2C (0x08-0x77):
+[RTC]   0x57  EEPROM (AT24C32?)
+[RTC]   0x68  DS3231
+[RTC] 2 dispositivo(s)
+[RTC] regs 00-12: 36 02 00 01 01 01 00 00 00 00 00 00 00 00 1C 88 00 1B 40  (2578 us)
+[RTC] hora: 2000-01-01 00:02:36  dia_semana=1  seculo=0  modo=24h
+[RTC] controle=0x1C (EOSC=0 INTCN=1)  status=0x88 (OSF=1 EN32kHz=1 BSY=0 A2F=0 A1F=0)  aging=0
+[RTC] temperatura interna: 27.25 C
+[RTC] regs 00-12: 41 02 00 01 01 01 00 00 00 00 00 00 00 00 1C 88 00 1B 00  (2206 us)
+[RTC] regs 00-12: 46 02 00 01 01 01 00 00 00 00 00 00 00 00 1C 88 00 1B 40  (2214 us)
+
+=== 2. Firmware coordenador 8.2, primeiro boot (DS3231 nunca acertado) ===
+[RELOGIO] boot 54, motivo do reset 1
+[RTC] estado: nao_lido -> parado
+[RTC] boot: DS3231 parado, leitura em 4373 us
+[RELOGIO] utc=invalida epoch=0 valida=0 fonte=nenhuma boot=54 desde_boot_ms=230
+
+=== 3. Acerto inicial (ferramentas/rtc.py acertar) ===
+-- tentativa 1 (o nó esvaziava a fila depois da regravação: o comando esperou no loop)
+[PC] enviado: hora 1796600704 (2026-12-06T23:45:04Z)
+[RTC] estado: parado -> ok
+[RTC] acerto gravado no DS3231 (OSF zerada)
+[RELOGIO] acertada (antes: invalida)
+[PC] DS3231 - PC = -549.0 ms (+-29.8); sistema - PC = -576.1 ms; estado ok; 26.75 C; ida e volta 9.8 ms
+-- reinício (abrir a porta) logo depois: hora lida do DS3231
+[RELOGIO] boot 56, motivo do reset 1
+[RTC] boot: DS3231 ok, leitura em 325237 us
+[RELOGIO] utc=2026-12-06T23:45:11Z epoch=1796600711 valida=1 fonte=rtc boot=56 desde_boot_ms=562
+-- tentativa 2
+[RELOGIO] boot 57, motivo do reset 1
+[RTC] boot: DS3231 ok, leitura em 808237 us
+[PC] enviado: hora 1796600742 (2026-12-06T23:45:42Z)
+[RTC] acerto gravado no DS3231 (OSF zerada)
+[RELOGIO] acertada; ajuste de +1 s
+[PC] DS3231 - PC = -3.6 ms (+-30.0); sistema - PC = -2.7 ms; estado ok; 26.75 C; ida e volta 9.7 ms
+-- conferência com a consulta a cada 10 ms (rtc.py corrigido)
+[RELOGIO] boot 58, motivo do reset 1
+[RTC] boot: DS3231 ok, leitura em 568211 us
+[PC] DS3231 - PC = -5.5 ms (+-4.8); sistema - PC = -4.4 ms; estado ok; 26.50 C; ida e volta 10.0 ms
+
+=== 4. Falta de energia: USB da COORD fora por ~5 min (boot 58 -> boot 59) ===
+-- consulta de=2026-12-06T23:47:30Z ate=2026-12-06T23:55:00Z (colunas: id,mac,hora,utc,boot_coord,desde_boot_s,boot_no,seq,...)
+[CONSULTA] 7294,88:57:21:70:a6:ec,valida,2026-12-06T23:48:33Z,58,25,34,269,...
+[CONSULTA] 7295,88:57:21:70:a6:ec,valida,2026-12-06T23:48:43Z,58,35,34,270,...
+[CONSULTA] 7296,88:57:21:70:a6:ec,valida,2026-12-06T23:48:50Z,59,15,34,271,...   <- 1ª leitura da fila do nó
+[CONSULTA] 7297,88:57:21:70:a6:ec,valida,2026-12-06T23:49:00Z,59,15,34,272,...
+  ... (seq 273 a 301, todas valida, de 10 em 10 s, recebidas com desde_boot_s de 15 a 36)
+[CONSULTA] 7327,88:57:21:70:a6:ec,valida,2026-12-06T23:54:02Z,59,36,34,302,...   <- última da fila
+[CONSULTA] 7328,88:57:21:70:a6:ec,valida,2026-12-06T23:54:12Z,59,45,34,303,...   <- 1ª leitura ao vivo
+[CONSULTA] pagina: entregues=45 fim=1 ... (seq 263 a 307 sem lacuna: 0 perdidas)
+-- boot seguinte (abrir a porta, boot 60): alertas reconstruídos
+[RTC] hora do sistema recuperada do DS3231
+[RTC] sincronia,2026-12-07T00:29:43Z,ajuste_us=+0,antes=invalida
+[RTC] boot: DS3231 ok, leitura em 508211 us
+[FS] carga: 16 segmentos, 7072 registros validos, 0 invalidos, em 662 ms
+[ALERTA] reconstruidos do historico: 1 ativos (85 transicoes na carga); tabela de 5152 bytes
+
+=== 5. Pilha retirada com a COORD desligada (~1 min), recolocada antes de ligar ===
+[RELOGIO] boot 63, motivo do reset 1
+[RTC] estado: nao_lido -> parado
+[RTC] boot: DS3231 parado, leitura em 4372 us
+[RELOGIO] utc=invalida epoch=0 valida=0 fonte=nenhuma boot=63 desde_boot_ms=231
+[RTC] leitura,946684819,parado,5251272,26.00          <- DS3231 voltou a 2000-01-01, OSF = 1
+[CONSULTA] 7559,88:57:21:70:a6:ec,sem_hora,-,62,8,34,534,...
+[CONSULTA] 7558,88:57:21:70:a6:ec,sem_hora,-,62,8,34,533,...
+-- reacerto
+[PC] enviado: hora 1796603682 (2026-12-07T00:34:42Z)
+[RTC] estado: parado -> ok
+[RTC] acerto gravado no DS3231 (OSF zerada)
+[PC] DS3231 - PC = -1.8 ms (+-5.7); sistema - PC = +0.3 ms; estado ok; 25.75 C; ida e volta 10.9 ms
+
+=== 6. Leitura no boot com o DS3231 ok (espera a virada do segundo), us ===
+325237, 808237, 568211, 508211, 955210, 184235, 748235, 307211  (n = 8; boots 56–69)
+Com o DS3231 parado (sem espera): 4373, 4373, 4372.
+
+=== 7. Tamanho (pio run, env esp32doit-devkit-v1) ===
+commit 299e73b (antes): RAM 61248 B, flash 1072272 B
+coordenador 8.2:        RAM 62712 B, flash 1111080 B  (+1464 B, +38808 B)

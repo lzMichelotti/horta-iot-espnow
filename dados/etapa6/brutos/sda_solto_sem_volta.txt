@@ -1,0 +1,170 @@
+     0.0 ets Jul 29 2019 12:21:46
+     0.0 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+     0.0 configsip: 0, SPIWP:0xee
+     0.0 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+     0.0 mode:DIO, clock div:2
+     0.0 load:0x3fff0030,len:4640
+     0.0 load:0x40078000,len:15632
+     0.0 load:0x40080400,len:3164
+     0.0 entry 0x4008059c
+     0.7 [BOOT] coordenador 8.2 - etapa 8
+     0.7 [RELOGIO] boot 65, motivo do reset 1
+     0.7 [RTC] estado: nao_lido -> ok
+     0.9 [RTC] hora do sistema recuperada do DS3231
+     0.9 [RTC] sincronia,2026-12-07T00:35:04Z,ajuste_us=+0,antes=invalida
+     0.9 [RTC] boot: DS3231 ok, leitura em 184235 us
+     0.9 [RELOGIO] utc=2026-12-07T00:35:04Z epoch=1796603704 valida=1 fonte=rtc boot=65 desde_boot_ms=422
+     0.9 [RTC] estado=ok temperatura=25.75 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=0 pendente=0 leitura_boot_us=184235
+     0.9 [PART] nome,tipo,subtipo,endereco,tamanho_kb
+     0.9 [PART] nvs,1,0x02,0x009000,20
+     0.9 [PART] otadata,1,0x00,0x00e000,8
+     0.9 [PART] app0,0,0x00,0x010000,2048
+     0.9 [PART] littlefs,1,0x83,0x210000,1920
+     0.9 [PART] coredump,1,0x03,0x3f0000,64
+     0.9 [MAC] STA 88:57:21:70:93:70
+     0.9 [MAC] AP  88:57:21:70:93:71
+     0.9 [BOOT] protocolo v3 (42 bytes, assinatura HMAC-SHA256 de 16)
+     0.9 [CFG] cadastro lido da NVS: 2 nos
+     0.9 [HTTP] token das rotas de escrita: configurado
+     1.0 [FS] LittleFS montado: 380 KB usados de 1920 KB
+     1.0 [FS] geracao do historico: f7bd392b
+     1.8 [FS] carga: 16 segmentos, 7104 registros validos, 0 invalidos, em 789 ms
+     1.9 [FS] estado: ok (rotacoes de emergencia 0, falhas seguidas 0)
+     1.9 [ALERTA] reconstruidos do historico: 1 ativos (85 transicoes na carga); tabela de 5152 bytes
+     1.9 [ALERTA] reconstrucao: 7104 registros, 48 ms nas regras (media 6 us por registro)
+     1.9 [ALERTA] ativo,solo_seco,88:57:21:70:a6:ec,horta1
+     2.0 [WIFI] varrendo canais...
+     5.6 [WIFI] varredura: 25 redes em 3605 ms
+     5.6 [WIFI] canal  1: 7 no canal, 8 sobrepostas, mais forte -58 dBm
+     5.6 [WIFI] canal  6: 0 no canal, 12 sobrepostas, mais forte -24 dBm
+     5.6 [WIFI] canal 11: 6 no canal, 4 sobrepostas, mais forte -24 dBm
+     5.8 [WIFI] SoftAP "horta-coord" canal 1, MAC AP 88:57:21:70:93:71, IP 192.168.4.1
+     5.9 [ESPNOW] pronto: versao 2, fila de 16 itens (272 bytes cada)
+     5.9 [HTTP] servidor na porta 80: http://192.168.4.1/api/v1/status
+     5.9 [HTTP] metodo,uri,codigo,bytes,us
+     5.9 [BOOT] carga+alertas 945 ms; radio pronto em 5399 ms; HTTP pronto em 5414 ms (millis desde o boot)
+     5.9 [CSV] t_ms,mac,nome,rssi,ruido,len,validacao,classe,perdidos,boot,seq,temp_c100,ur_c100,solo_mv,alim_mv,estados,motivo_boot,acordado_ant_ms,tent_ant,flags,idade_s,conf
+     5.9 [RESUMO] t_ms,mac,nome,recebidos,rejeitados,aceitos,perdidos,descartados,reinicios,sem_ack,entrega_pct,rssi_medio,rssi_min,rssi_max,fora_de_ordem
+    15.0 [RELOGIO] utc=2026-12-07T00:35:18Z epoch=1796603718 valida=1 fonte=rtc boot=65 desde_boot_ms=14571
+    15.0 [RTC] estado=ok temperatura=25.75 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=0 pendente=0 leitura_boot_us=184235
+    15.8 [CSV] 15333,88:57:21:70:a6:ec,horta1,-51,-96,42,nenhuma,fora_de_ordem,0,34,550,2333,9407,2019,356,0,8,641,1,16,0,34:548
+    15.8 [CSV] 15339,88:57:21:70:a6:ec,horta1,-51,-96,42,nenhuma,novo,0,34,549,2326,9398,2020,348,0,8,582,1,24,10,34:548
+    15.9 [FS] gravado,16,54,102133
+    15.9 [CSV] 15455,88:57:21:70:a6:ec,horta1,-51,-96,42,nenhuma,novo,0,34,550,2333,9407,2019,356,0,8,641,1,16,0,34:549
+    16.0 [FS] gravado,16,55,66861
+    25.8 [CSV] 25318,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,551,2337,9409,2019,352,0,8,587,1,16,0,34:550
+    25.8 [FS] gravado,16,56,73526
+    35.1 [RELOGIO] utc=2026-12-07T00:35:38Z epoch=1796603738 valida=1 fonte=rtc boot=65 desde_boot_ms=34614
+    35.1 [RTC] estado=ok temperatura=25.75 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=0 pendente=0 leitura_boot_us=184235
+    35.8 [CSV] 35307,88:57:21:70:a6:ec,horta1,-51,-96,42,nenhuma,novo,0,34,552,2342,9401,2016,352,0,8,582,1,16,0,34:551
+    36.1 [FS] gravado,16,57,374039
+    45.7 [CSV] 45298,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,553,2337,9385,2015,354,0,8,582,1,16,0,34:552
+    45.8 [FS] gravado,16,58,63263
+    55.0 [RELOGIO] utc=2026-12-07T00:35:58Z epoch=1796603758 valida=1 fonte=rtc boot=65 desde_boot_ms=54584
+    55.0 [RTC] estado=ok temperatura=25.75 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=0 pendente=0 leitura_boot_us=184235
+    55.7 [CSV] 55288,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,554,2329,9397,2014,355,0,8,582,1,16,0,34:553
+    55.8 [FS] gravado,16,59,60373
+    60.4 [RESUMO] 60002,88:57:21:70:a6:ec,horta1,7,0,6,0,0,0,0,100.00,-50.6,-51,-50,1
+    65.7 [CSV] 65270,88:57:21:70:a6:ec,horta1,-47,-96,42,nenhuma,novo,0,34,555,2341,9403,2019,352,0,8,582,1,16,0,34:554
+    65.8 [FS] gravado,16,60,66351
+    75.1 [RELOGIO] utc=2026-12-07T00:36:18Z epoch=1796603778 valida=1 fonte=rtc boot=65 desde_boot_ms=74661
+    75.1 [RTC] estado=ok temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=0 pendente=0 leitura_boot_us=184235
+    75.7 [CSV] 75245,88:57:21:70:a6:ec,horta1,-56,-96,42,nenhuma,novo,0,34,556,2341,9409,2021,356,0,8,583,1,16,0,34:555
+    75.8 [FS] gravado,16,61,65303
+    85.7 [CSV] 85235,88:57:21:70:a6:ec,horta1,-53,-96,42,nenhuma,novo,0,34,557,2354,9381,2017,360,0,8,582,1,16,0,34:556
+    85.7 [FS] gravado,16,62,66966
+    95.1 [RELOGIO] utc=2026-12-07T00:36:38Z epoch=1796603798 valida=1 fonte=rtc boot=65 desde_boot_ms=94627
+    95.1 [RTC] estado=ok temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=0 pendente=0 leitura_boot_us=184235
+    95.7 [CSV] 95221,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,558,2337,9379,2017,350,0,8,582,1,16,0,34:557
+    95.7 [FS] gravado,16,63,58160
+   105.7 [CSV] 105209,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,559,2318,9389,2016,354,0,8,583,1,16,0,34:558
+   105.7 [FS] gravado,16,64,66499
+   115.1 [RELOGIO] utc=2026-12-07T00:36:58Z epoch=1796603818 valida=1 fonte=rtc boot=65 desde_boot_ms=114600
+   115.1 [RTC] estado=ok temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=0 pendente=0 leitura_boot_us=184235
+   115.6 [CSV] 115195,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,560,2306,9406,2020,352,0,8,582,1,16,1,34:559
+   115.7 [FS] gravado,16,65,73658
+   120.4 [RESUMO] 120000,88:57:21:70:a6:ec,horta1,13,0,12,0,0,0,0,100.00,-50.7,-56,-47,1
+   120.9 [120425][E][esp32-hal-i2c-ng.c:372] i2cWriteReadNonStop(): i2c_master_transmit_receive failed: [259] ESP_ERR_INVALID_STATE
+   120.9 [120436][E][Wire.cpp:532] requestFrom(): i2cWriteReadNonStop returned Error 259
+   120.9 [RTC] estado: ok -> sem_resposta
+   125.6 [CSV] 125190,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,561,2300,9446,2019,358,0,8,583,1,16,0,34:560
+   125.7 [FS] gravado,16,66,68893
+   135.0 [RELOGIO] utc=2026-12-07T00:37:18Z epoch=1796603838 valida=1 fonte=rtc boot=65 desde_boot_ms=134584
+   135.0 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=1 pendente=0 leitura_boot_us=184235
+   135.6 [CSV] 135178,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,562,2303,9470,2012,358,0,8,600,1,16,0,34:561
+   135.7 [FS] gravado,16,67,70171
+   145.6 [CSV] 145167,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,563,2303,9508,2013,363,0,8,586,1,16,0,34:562
+   145.7 [FS] gravado,16,68,67674
+   155.1 [RELOGIO] utc=2026-12-07T00:37:38Z epoch=1796603858 valida=1 fonte=rtc boot=65 desde_boot_ms=154661
+   155.1 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=1 pendente=0 leitura_boot_us=184235
+   155.6 [CSV] 155160,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,564,2302,9512,2019,353,0,8,582,1,16,0,34:563
+   155.7 [FS] gravado,16,69,73728
+   165.6 [CSV] 165153,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,565,2296,9516,2018,360,0,8,582,1,16,0,34:564
+   165.7 [FS] gravado,16,70,74930
+   175.1 [RELOGIO] utc=2026-12-07T00:37:58Z epoch=1796603878 valida=1 fonte=rtc boot=65 desde_boot_ms=174652
+   175.1 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=1 pendente=0 leitura_boot_us=184235
+   175.6 [CSV] 175142,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,566,2310,9523,2019,350,0,8,582,1,16,0,34:565
+   176.0 [FS] gravado,16,71,384045
+   180.4 [RESUMO] 180000,88:57:21:70:a6:ec,horta1,19,0,18,0,0,0,0,100.00,-50.4,-56,-47,1
+   180.9 [180425][E][esp32-hal-i2c-ng.c:372] i2cWriteReadNonStop(): i2c_master_transmit_receive failed: [259] ESP_ERR_INVALID_STATE
+   180.9 [180436][E][Wire.cpp:532] requestFrom(): i2cWriteReadNonStop returned Error 259
+   185.6 [CSV] 185132,88:57:21:70:a6:ec,horta1,-51,-96,42,nenhuma,novo,0,34,567,2319,9518,2016,356,0,8,584,1,16,0,34:566
+   185.6 [FS] gravado,16,72,65339
+   195.1 [RELOGIO] utc=2026-12-07T00:38:18Z epoch=1796603898 valida=1 fonte=rtc boot=65 desde_boot_ms=194624
+   195.1 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=2 pendente=0 leitura_boot_us=184235
+   195.6 [CSV] 195117,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,568,2333,9510,2018,355,0,8,583,1,16,0,34:567
+   195.6 [FS] gravado,16,73,66878
+   205.5 [CSV] 205099,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,569,2350,9471,2020,359,0,8,582,1,16,0,34:568
+   205.6 [FS] gravado,16,74,70935
+   215.0 [RELOGIO] utc=2026-12-07T00:38:38Z epoch=1796603918 valida=1 fonte=rtc boot=65 desde_boot_ms=214597
+   215.1 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=2 pendente=0 leitura_boot_us=184235
+   215.5 [CSV] 215090,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,570,2361,9433,2019,353,0,8,582,1,16,0,34:569
+   215.6 [FS] gravado,16,75,69130
+   225.5 [CSV] 225078,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,571,2350,9394,2017,357,0,8,585,1,16,0,34:570
+   225.6 [FS] gravado,16,76,71517
+   235.0 [RELOGIO] utc=2026-12-07T00:38:58Z epoch=1796603938 valida=1 fonte=rtc boot=65 desde_boot_ms=234579
+   235.0 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=2 pendente=0 leitura_boot_us=184235
+   235.5 [CSV] 235065,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,572,2332,9394,2017,349,0,8,594,1,16,0,34:571
+   235.6 [FS] gravado,16,77,66710
+   240.4 [RESUMO] 240001,88:57:21:70:a6:ec,horta1,25,0,24,0,0,0,0,100.00,-50.1,-56,-47,1
+   240.9 [240426][E][esp32-hal-i2c-ng.c:372] i2cWriteReadNonStop(): i2c_master_transmit_receive failed: [259] ESP_ERR_INVALID_STATE
+   240.9 [240437][E][Wire.cpp:532] requestFrom(): i2cWriteReadNonStop returned Error 259
+   245.5 [CSV] 245056,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,573,2340,9399,2020,352,0,8,585,1,16,0,34:572
+   245.6 [FS] gravado,16,78,105372
+   255.0 [RELOGIO] utc=2026-12-07T00:39:18Z epoch=1796603958 valida=1 fonte=rtc boot=65 desde_boot_ms=254591
+   255.0 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=3 pendente=0 leitura_boot_us=184235
+   255.5 [CSV] 255037,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,574,2342,9401,2020,351,0,8,588,1,16,0,34:573
+   255.5 [FS] gravado,16,79,51611
+   265.5 [CSV] 265033,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,575,2345,9399,2016,352,0,8,582,1,16,0,34:574
+   265.5 [FS] gravado,16,80,52770
+   275.1 [RELOGIO] utc=2026-12-07T00:39:38Z epoch=1796603978 valida=1 fonte=rtc boot=65 desde_boot_ms=274614
+   275.1 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=3 pendente=0 leitura_boot_us=184235
+   275.5 [CSV] 275028,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,576,2343,9397,2019,347,0,8,582,1,16,0,34:575
+   275.5 [FS] gravado,16,81,45939
+   285.5 [CSV] 285012,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,577,2331,9405,2019,347,0,8,583,1,16,0,34:576
+   285.5 [FS] gravado,16,82,49999
+   295.0 [RELOGIO] utc=2026-12-07T00:39:58Z epoch=1796603998 valida=1 fonte=rtc boot=65 desde_boot_ms=294591
+   295.0 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=3 pendente=0 leitura_boot_us=184235
+   295.4 [CSV] 295000,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,578,2320,9421,2015,346,0,8,582,1,16,0,34:577
+   295.5 [FS] gravado,16,83,57770
+   300.4 [RESUMO] 300000,88:57:21:70:a6:ec,horta1,31,0,30,0,0,0,0,100.00,-49.9,-56,-47,1
+   300.9 [300426][E][esp32-hal-i2c-ng.c:372] i2cWriteReadNonStop(): i2c_master_transmit_receive failed: [259] ESP_ERR_INVALID_STATE
+   300.9 [300437][E][Wire.cpp:532] requestFrom(): i2cWriteReadNonStop returned Error 259
+   305.4 [CSV] 304990,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,579,2311,9441,2022,351,0,8,582,1,16,0,34:578
+   305.5 [FS] gravado,16,84,54100
+   315.0 [RELOGIO] utc=2026-12-07T00:40:18Z epoch=1796604018 valida=1 fonte=rtc boot=65 desde_boot_ms=314570
+   315.0 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=4 pendente=0 leitura_boot_us=184235
+   315.4 [CSV] 314983,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,580,2320,9459,2022,351,0,8,583,1,16,0,34:579
+   315.8 [FS] gravado,16,85,361031
+   325.4 [CSV] 324967,88:57:21:70:a6:ec,horta1,-50,-96,42,nenhuma,novo,0,34,581,2323,9464,2018,352,0,8,582,1,16,0,34:580
+   325.5 [FS] gravado,16,86,48003
+   335.1 [RELOGIO] utc=2026-12-07T00:40:38Z epoch=1796604038 valida=1 fonte=rtc boot=65 desde_boot_ms=334643
+   335.1 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=4 pendente=0 leitura_boot_us=184235
+   335.4 [CSV] 334956,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,582,2334,9459,2017,354,0,8,585,1,16,0,34:581
+   335.4 [FS] gravado,16,87,49745
+   345.4 [CSV] 344947,88:57:21:70:a6:ec,horta1,-49,-96,42,nenhuma,novo,0,34,583,2316,9452,2020,351,0,8,582,1,16,0,34:582
+   345.4 [FS] gravado,16,88,51236
+   355.1 [RELOGIO] utc=2026-12-07T00:40:58Z epoch=1796604058 valida=1 fonte=rtc boot=65 desde_boot_ms=354626
+   355.1 [RTC] estado=sem_resposta temperatura=25.25 ultima_sincronia=2026-12-07T00:35:04Z ajuste_ms=0 falhas=4 pendente=0 leitura_boot_us=184235
+   355.4 [CSV] 354929,88:57:21:70:a6:ec,horta1,-55,-96,42,nenhuma,novo,0,34,584,2324,9461,2019,347,0,8,583,1,16,0,34:583
+   355.4 [FS] gravado,16,89,50534
