@@ -20,7 +20,7 @@
 namespace {
 
 constexpr const char* BASE = "http://192.168.4.1";
-char linha[200];
+char linha[300];
 size_t n = 0;
 
 void conectar() {
@@ -36,20 +36,38 @@ void conectar() {
     Serial.println("### wifi FALHOU (SSID/senha do segredos.h do coordenador?)");
 }
 
-void requisitar(const char* metodo, const char* caminho) {
+// Escrita (revisão ERRC, A6): "PUT /api/v1/hora|<token ou ->|<corpo JSON>"
+void requisitar(const char* metodo, char* caminho) {
   conectar();
   if (WiFi.status() != WL_CONNECTED) return;
+  const char* token = nullptr;
+  const char* corpo = "";
+  char* sep = strchr(caminho, '|');
+  if (sep != nullptr) {
+    *sep = '\0';
+    token = sep + 1;
+    char* sep2 = strchr(token, '|');
+    if (sep2 != nullptr) {
+      *sep2 = '\0';
+      corpo = sep2 + 1;
+    }
+    if (strcmp(token, "-") == 0) token = nullptr;
+  }
   HTTPClient http;
   String url = String(BASE) + caminho;
   uint32_t t0 = millis();
   http.begin(url);
-  int codigo = strcmp(metodo, "GET") == 0 ? http.GET() : http.sendRequest(metodo);
-  String corpo = codigo > 0 ? http.getString() : String();
+  if (token != nullptr) http.addHeader("Authorization", String("Bearer ") + token);
+  if (*corpo) http.addHeader("Content-Type", "application/json");
+  int codigo = strcmp(metodo, "GET") == 0 ? http.GET()
+                                          : http.sendRequest(metodo, reinterpret_cast<uint8_t*>(const_cast<char*>(corpo)),
+                                                             strlen(corpo));
+  String resposta = codigo > 0 ? http.getString() : String();
   uint32_t ms = millis() - t0;
   http.end();
-  Serial.printf("### status=%d ms=%lu bytes=%u url=%s\n", codigo, (unsigned long)ms, (unsigned)corpo.length(),
+  Serial.printf("### status=%d ms=%lu bytes=%u url=%s\n", codigo, (unsigned long)ms, (unsigned)resposta.length(),
                 caminho);
-  Serial.println(corpo);
+  Serial.println(resposta);
   Serial.println("### fim");
 }
 
